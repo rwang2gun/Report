@@ -4,13 +4,15 @@
 
 ## 대상 게임
 
+게임별 카탈로그·매트릭스의 게재 순서는 **2026.08호부터** 아래와 같이 변경됐습니다(G1~G7). 2026.02~07호는 발행 당시 순서를 그대로 둡니다.
+
 - 원신 (Genshin Impact)
 - 붕괴: 스타레일 (Honkai: Star Rail)
 - 젠레스 존 제로 (Zenless Zone Zero)
 - 명조: 워더링 웨이브 (Wuthering Waves)
-- 명일방주: 엔드필드 (Arknights: Endfield)
-- 승리의 여신: 니케 (NIKKE)
 - 이환 (Neverness to Everness) — 2026.05호부터 편입
+- 승리의 여신: 니케 (NIKKE)
+- 명일방주: 엔드필드 (Arknights: Endfield)
 
 ## 구성
 
