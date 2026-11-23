@@ -128,6 +128,7 @@ const html = `<!DOCTYPE html>
   .elem-filter { display: flex; flex-direction: column; gap: 4px; }
   .elem-btn { padding: 5px 8px; border-radius: 4px; border: 1px solid #30363d; background: #0d1117; color: #8b949e; font-size: 11px; cursor: pointer; display: flex; align-items: center; gap: 7px; transition: all 0.15s; user-select: none; }
   .elem-btn .dot { width: 9px; height: 9px; border-radius: 50%; flex-shrink: 0; }
+  .elem-btn .cnt { margin-left: auto; opacity: 0.6; font-variant-numeric: tabular-nums; padding-left: 6px; }
   .elem-btn.active { border-color: currentColor; background: #1a1f2e; }
   .elem-btn:not(.active) { opacity: 0.45; }
   .elem-btn:hover { opacity: 1; }
@@ -203,6 +204,11 @@ const html = `<!DOCTYPE html>
     </div>
 
     <div>
+      <div class="panel-title">에이전트 클래스 필터</div>
+      <div class="elem-filter" id="class-filter"></div>
+    </div>
+
+    <div>
       <div class="panel-title">범례 — 스킬 대분류</div>
       <div class="legend">
         <div class="legend-item"><div class="legend-dot" style="background:#388bfd"></div> 핵심스킬</div>
@@ -260,7 +266,7 @@ const VERSIONS = ${JSON.stringify(versions)};
 // Color maps
 const elementColor = {
   '물리': '#c0c0c0', '불': '#e05c2a', '얼음': '#5bc4f5',
-  '전기': '#f5d542', '에테르': '#b06adb'
+  '전기': '#f5d542', '에테르': '#b06adb', '바람': '#33ccb3'
 };
 const majorColor = {
   '핵심스킬': '#388bfd', '궁극기': '#d29922', '콤보공격': '#6f42c1',
@@ -277,8 +283,9 @@ const tierColor = { 'S': '#ffa726', 'A': '#d160ff' };
 
 // State
 let selectedVersions = new Set(VERSIONS);
-let selectedElements = new Set(['물리', '불', '얼음', '전기', '에테르']);
+let selectedElements = new Set(['물리', '불', '얼음', '전기', '에테르', '바람']);
 let selectedTiers = new Set(['S', 'A']);
+let selectedClasses = new Set(['강공', '격파', '이상', '지원', '방어', '명파']);
 let simulation = null;
 let highlightedNodeId = null;
 let currentLinks = [];  // 하이라이트용 현재 링크 캐시
@@ -314,7 +321,8 @@ const elemDefs = [
   { key: '불',   color: '#e05c2a' },
   { key: '얼음', color: '#5bc4f5' },
   { key: '전기', color: '#f5d542' },
-  { key: '에테르', color: '#b06adb' }
+  { key: '에테르', color: '#b06adb' },
+  { key: '바람', color: '#33ccb3' }
 ];
 const elemFilter = document.getElementById('elem-filter');
 elemDefs.forEach(({ key, color }) => {
@@ -356,6 +364,36 @@ tierDefs.forEach(({ key, label, color }) => {
     rebuildGraph();
   };
   tierFilter.appendChild(btn);
+});
+
+// 에이전트 클래스 필터 버튼 생성
+const classDefs = [
+  { key: '강공', color: '#f5474a' },
+  { key: '격파', color: '#4fc3f7' },
+  { key: '이상', color: '#66bb6a' },
+  { key: '지원', color: '#ffca28' },
+  { key: '방어', color: '#90a4ae' },
+  { key: '명파', color: '#ec407a' }
+];
+const classFilter = document.getElementById('class-filter');
+classDefs.forEach(({ key, color }) => {
+  const btn = document.createElement('div');
+  btn.className = 'elem-btn active';
+  btn.dataset.cls = key;
+  btn.style.color = color;
+  const dot = document.createElement('span');
+  dot.className = 'dot';
+  dot.style.background = color;
+  dot.style.borderRadius = '2px';
+  btn.appendChild(dot);
+  btn.appendChild(document.createTextNode(key));
+  btn.onclick = () => {
+    btn.classList.toggle('active');
+    if (btn.classList.contains('active')) selectedClasses.add(key);
+    else selectedClasses.delete(key);
+    rebuildGraph();
+  };
+  classFilter.appendChild(btn);
 });
 
 // SVG setup
@@ -418,13 +456,40 @@ function moveTooltip(event) {
 
 function hideTooltip() { tooltip.style.display = 'none'; }
 
+// 필터 버튼 우측 카운트 갱신 — 각 버튼은 "자기 차원을 제외한 나머지 필터"를
+// 통과하면서 그 값에 해당하는 에이전트 수를 표시한다 (모두 켜면 합=화면 표시 수).
+function updateFilterCounts() {
+  const okVer  = a => selectedVersions.has(a.version);
+  const okElem = a => selectedElements.has(a.element);
+  const okTier = a => selectedTiers.has(a.grade) || !a.grade;
+  const okCls  = a => selectedClasses.has(a.cls) || !a.cls;
+  const setCnt = (btn, n) => {
+    let s = btn.querySelector('.cnt');
+    if (!s) { s = document.createElement('span'); s.className = 'cnt'; btn.appendChild(s); }
+    s.textContent = n;
+  };
+  document.querySelectorAll('#elem-filter [data-element]').forEach(btn => {
+    const k = btn.dataset.element;
+    setCnt(btn, AGENTS.filter(a => okVer(a) && okTier(a) && okCls(a) && a.element === k).length);
+  });
+  document.querySelectorAll('#tier-filter [data-tier]').forEach(btn => {
+    const k = btn.dataset.tier;
+    setCnt(btn, AGENTS.filter(a => okVer(a) && okElem(a) && okCls(a) && a.grade === k).length);
+  });
+  document.querySelectorAll('#class-filter [data-cls]').forEach(btn => {
+    const k = btn.dataset.cls;
+    setCnt(btn, AGENTS.filter(a => okVer(a) && okElem(a) && okTier(a) && a.cls === k).length);
+  });
+}
+
 // Main graph build
 function rebuildGraph() {
   highlightedNodeId = null;
   clearInfoPanel();
   const visibleAgents = AGENTS.filter(a =>
     selectedVersions.has(a.version) && selectedElements.has(a.element) &&
-    (selectedTiers.has(a.grade) || !a.grade));
+    (selectedTiers.has(a.grade) || !a.grade) &&
+    (selectedClasses.has(a.cls) || !a.cls));
   const visibleAgentNames = new Set(visibleAgents.map(a => a.name));
   const visibleSkills = SKILLS.filter(s => visibleAgentNames.has(s.agent));
 
@@ -491,6 +556,7 @@ function rebuildGraph() {
   document.getElementById('status-nodes').textContent = \`에이전트: \${agentNodes.length}\`;
   document.getElementById('status-skills').textContent = \`스킬: \${skillNodes.length}\`;
   document.getElementById('status-attrs').textContent = \`속성 노드: \${attrNodes.length}\`;
+  updateFilterCounts();
 
   // Preserve positions of existing nodes
   const existingPos = new Map();
@@ -560,7 +626,7 @@ function rebuildGraph() {
 // 중요도별 속성 노드 반지름 계산
 const ATTR_RADIUS_MIN   = 6;
 const ATTR_RADIUS_SCALE = 3;
-const attrRadiusMax = { effects: 32, damage: 26, synergies: 20, reactions: 14 };
+const attrRadiusMax = { effects: 50, damage: 26, synergies: 20, reactions: 14 };
 
 function attrNodeRadius(d) {
   const max = attrRadiusMax[d.attrType] || 18;
@@ -573,7 +639,8 @@ const damageColor = {
   '불 피해':   '#e05c2a',
   '얼음 피해': '#5bc4f5',
   '전기 피해': '#f5d542',
-  '에테르 피해': '#b06adb'
+  '에테르 피해': '#b06adb',
+  '바람 피해': '#33ccb3'
 };
 function getDamageColor(label) {
   return damageColor[label] || '#ff7b7b';
