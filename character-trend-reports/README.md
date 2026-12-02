@@ -31,6 +31,7 @@
   - 2026.02~03호 = Sensor Tower Blog · ixbt.games 교차 추정치
   - 2026.04~06호 = [revenue.ennead.cc](https://revenue.ennead.cc/revenue) 실측 합산 (**중국 Android 제외**)
   - **2026.07호부터 = Sensor Tower '전체' 기준 — 중국 Android 추정 포함** · [ixbt.games](https://ixbt.games/) 월간 집계 + gacharevenue·eog.gg 파이프라인 (07~10호 동일 기준이므로 이 네 호끼리는 직접 비교 가능)
+  - **2026.11호 = GACHAREVENUE([revenue.ennead.cc](https://revenue.ennead.cc/revenue)) 단독 기준** — 발행 시점에 11월 수치를 공개한 트래커가 이곳뿐이었다. 두 계열의 10월 값이 최대 27% 어긋나므로(엔드필드 $8M vs $10.2M) **08~10호 차트와 직접 비교 금지**. 기준 전환으로 9월 값을 같은 축으로 확보할 수 없어 **11호는 추이 차트를 2개월(OCT·NOV)만** 제시한다.
   - 예: 원신 2026.06은 06호 표기 `$20.6M`(제외) = 07호 표기 `$32.3M`(포함). 같은 달·같은 게임인데 기준이 달라 1.6배 차이납니다.
   - 07호에서 기준을 바꾼 이유: ennead.cc가 데이터를 인증 API 뒤로 옮겨 조회가 막히고, 대체 트래커(eog.gg)가 **2026년 7월분부터 중국 Android 모델링을 새로 도입**해 같은 표에서 전월 대비를 계산하면 방법론 변경분이 성장률로 잡히는 문제가 있었습니다(사이트 전체 합계가 한 달에 $440M→$639M로 급증).
   - **과거 호는 발행 당시 기준으로 보존**하며 소급 재작성하지 않습니다.
@@ -47,6 +48,7 @@
 
 | 월 | 파일 | 비고 |
 |---|---|---|
+| 2026.11 | `2026-11.html` | VOL.09 · 8 캐릭터 · 스타레일 서비스 이래 최고 $57.1M(13위→1위), 환원과 과금 대상을 한 패치에 묶은 「기연 성혼」, 니케 4주년 지연 폭발 +152% · **매출 기준 변경(GACHAREVENUE)** |
 | 2026.10 | `2026-10.html` | VOL.08 · 9 캐릭터 · 명조가 원신 제치고 글로벌 2위($28.0M), HoYo 3사 동시 붕괴(스타레일 13위·젠레스 11위 톱10 탈락), 니케 4주년 역대 최대 환원 |
 | 2026.09 | `2026-09.html` | VOL.07 · 11 캐릭터 · 원신 6주년 사상 첫 한정 5성 선택권 → +30.8% 1위 복귀, 「별 확산」 생태계 2개월 분할 판매, 젠레스 −54.5% 톱10 탈락 |
 | 2026.08 | `2026-08.html` | VOL.06 · 9 캐릭터 · 원신 7번째 국가 스네즈나야 개방에도 −31.4%, HoYo 3사 하락률 2%p 수렴, 니케 페르소나 3작품 동시 콜라보 |
@@ -61,7 +63,7 @@
 
 GitHub에서 HTML 파일을 직접 미리보려면 [`htmlpreview.github.io`](https://htmlpreview.github.io/) 경유:
 
-`https://htmlpreview.github.io/?https://github.com/rwang2gun/Report/blob/main/character-trend-reports/2026-10.html`
+`https://htmlpreview.github.io/?https://github.com/rwang2gun/Report/blob/main/character-trend-reports/2026-11.html`
 
 또는 파일을 다운로드해 로컬 브라우저로 열기.
 

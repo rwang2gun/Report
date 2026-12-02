@@ -1,0 +1,1599 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8" />
+<title>경쟁작 캐릭터 트렌드 월간 보고서 — 2026.11</title>
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css">
+<style>
+:root {
+  --bg: #FBF6EA; --section: #F3EAD3; --card: #FFFBF1; --card-2: #F6EDD7;
+  --line: #E2D6BA; --line-soft: #EDE3CA; --line-strong: #C4B594;
+  --fg: #2B241A; --fg-h: #1A140D; --fg-2: #5B503F; --fg-3: #8C7F66; --fg-4: #B0A386;
+  --info: #4A6FA5; --emph: #A0557B; --pos: #5E8A4A; --neg: #B54545; --warn: #C08A28;
+  --pk-f: #D88AA8; --pk-m: #6F93B8; --pk-r: #A89B82; --pk-x: #9A7BA8; --pk-u: #BEB39A;
+  --role-SS: #C25C8A; --role-S: #8B6BA8; --role-A: #4A6FA5; --role-T2: #B58A3A;
+  --h1: 32px; --h2: 24px; --h3: 18px; --body: 15px; --small: 13.5px; --caption: 12.5px;
+}
+* { box-sizing: border-box; }
+html { scroll-padding-top: 229px; scroll-behavior: smooth; }
+html, body {
+  margin: 0; padding: 0; background: var(--bg); color: var(--fg);
+  font-family: "Pretendard", "Noto Sans KR", -apple-system, BlinkMacSystemFont, sans-serif;
+  font-size: var(--body); line-height: 1.55; -webkit-font-smoothing: antialiased;
+  font-feature-settings: "tnum" 1, "cv11" 1;
+}
+.mono { font-family: "Pretendard", "Noto Sans KR", sans-serif; font-variant-numeric: tabular-nums; }
+.inter { font-family: "Inter", sans-serif; font-variant-numeric: tabular-nums; }
+.page { max-width: 1200px; margin: 0 auto; padding: 0 40px 80px; }
+.sticky-topbar {
+  position: sticky; top: 0; z-index: 60;
+  background: var(--bg);
+  margin-left: -40px; margin-right: -40px;
+  padding: 32px 40px 7px;
+  box-shadow: 0 6px 14px -8px rgba(26, 20, 13, 0.12);
+}
+.rpt-header {
+  display: grid; grid-template-columns: 1fr auto; gap: 24px; align-items: end;
+  padding-bottom: 20px; border-bottom: 1px solid var(--line-strong); margin-bottom: 28px;
+}
+.rpt-header .eyebrow { font-size: 12.5px; letter-spacing: 0.12em; color: var(--fg-3); text-transform: uppercase; margin-bottom: 10px; }
+.rpt-header .back-link {
+  display: inline-flex; align-items: center; gap: 6px;
+  font-size: 12.5px; color: var(--fg-3); text-decoration: none;
+  padding: 4px 10px 4px 8px; border: 1px solid var(--line);
+  border-radius: 4px; background: var(--card);
+  margin-bottom: 14px; transition: all 0.15s;
+  letter-spacing: 0.02em;
+}
+.rpt-header .back-link:hover { color: var(--fg-h); border-color: var(--line-strong); background: var(--card-2); }
+.rpt-header .back-link .arrow { font-size: 14px; line-height: 1; }
+.rpt-header .title-row { display: flex; align-items: center; gap: 18px; flex-wrap: wrap; }
+.rpt-header .month-badge {
+  display: inline-flex; align-items: center;
+  padding: 9px 18px 10px; border-radius: 7px;
+  background: var(--emph); color: #FFFBF1;
+  font-family: "Inter", sans-serif; font-variant-numeric: tabular-nums;
+  font-size: 30px; font-weight: 700; letter-spacing: -0.01em; line-height: 1;
+  white-space: nowrap; box-shadow: 0 2px 6px rgba(160, 85, 123, 0.22);
+}
+.rpt-header h1 { font-size: var(--h1); font-weight: 600; margin: 0; color: var(--fg-h); letter-spacing: -0.01em; }
+.rpt-header h1 .muted { color: var(--fg-3); font-weight: 400; }
+.meta-row { display: flex; gap: 28px; font-size: 12.5px; color: var(--fg-2); text-align: right; justify-content: flex-end; }
+.meta-row .k { color: var(--fg-4); display: block; margin-bottom: 3px; letter-spacing: 0.08em; }
+.meta-row .v { color: var(--fg); font-size: 14.5px; }
+.meta-row .v .hl { color: var(--info); }
+.toc {
+  display: flex; gap: 4px; margin-bottom: 24px; padding: 4px;
+  background: var(--section); border: 1px solid var(--line); border-radius: 6px; font-size: 12.5px;
+}
+.toc a { color: var(--fg-2); padding: 6px 10px; border-radius: 4px; text-decoration: none; transition: all 0.15s; white-space: nowrap; }
+.toc a:hover { color: var(--fg); background: var(--card); }
+.toc a .n { color: var(--fg-4); margin-right: 6px; }
+.summary {
+  background: var(--section); border: 1px solid var(--line);
+  border-left: 3px solid var(--emph); border-radius: 6px;
+  padding: 22px 26px; margin-top: 10px; margin-bottom: 40px;
+}
+.summary .label { font-size: 12.5px; letter-spacing: 0.1em; color: var(--emph); text-transform: uppercase; margin-bottom: 14px; }
+.summary ol { margin: 0; padding: 0; list-style: none; display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
+.summary ol li { display: grid; grid-template-columns: auto 1fr; gap: 14px; align-items: start; }
+.summary ol li .num { font-family: "Inter", sans-serif; font-size: 28px; font-weight: 700; color: var(--emph); line-height: 1; opacity: 0.35; }
+.summary ol li .txt { color: var(--fg); font-size: 15px; }
+.summary ol li .txt strong { color: var(--fg-h); font-weight: 600; display: block; margin-bottom: 3px; }
+.summary ol li .txt span { color: var(--fg-2); font-size: 14px; }
+.section-head {
+  display: flex; align-items: baseline; gap: 14px;
+  margin: 56px 0 20px; padding-bottom: 12px; border-bottom: 1px solid var(--line);
+}
+.section-head .sigil { font-size: var(--h2); font-weight: 600; color: var(--fg-3); letter-spacing: -0.005em; font-family: "Inter", sans-serif; font-variant-numeric: tabular-nums; }
+.section-head h2 { font-size: var(--h2); font-weight: 600; margin: 0; color: var(--fg-h); letter-spacing: -0.005em; }
+.section-head .hint { font-size: 12.5px; color: var(--fg-3); margin-left: auto; }
+.game-card { background: var(--card); border: 1px solid var(--line); border-radius: 8px; margin-bottom: 18px; overflow: hidden; }
+.gc-header { display: grid; grid-template-columns: auto 1fr auto; gap: 18px; align-items: center; padding: 16px 22px; border-bottom: 1px solid var(--line-soft); }
+.gc-header .gc-idx { font-size: 12.5px; color: var(--fg-4); width: 28px; }
+.gc-icon, .gcb-icon {
+  width: 40px;
+  height: 40px;
+  border-radius: 9px;
+  display: block;
+  object-fit: cover;
+  border: 1px solid var(--line-soft);
+  background: var(--card-2);
+  flex-shrink: 0;
+}
+.gcb-icon { width: 36px; height: 36px; border-radius: 8px; }
+.gc-header .gc-title { font-size: 18.5px; font-weight: 500; color: var(--fg-2); letter-spacing: -0.005em; }
+.gc-header .gc-studio { display: inline-block; margin-left: 10px; font-size: 12.5px; color: var(--fg-3); font-weight: 400; }
+.gc-header .gc-version { font-size: 12.5px; color: var(--fg-2); text-align: right; }
+.gc-header .gc-version .ver { color: var(--info); }
+.gc-metrics { display: grid; grid-template-columns: repeat(3, 1fr); border-bottom: 1px solid var(--line-soft); }
+.gc-metrics .m { padding: 14px 22px; border-right: 1px solid var(--line-soft); }
+.gc-metrics .m:last-child { border-right: 0; }
+.gc-metrics .m-k { font-size: 12px; color: var(--fg-4); letter-spacing: 0.08em; text-transform: uppercase; margin-bottom: 6px; }
+.gc-metrics .m-v { font-family: "Inter", sans-serif; font-size: 16.5px; font-weight: 500; color: var(--fg); }
+.gc-metrics .m-v.pos { color: var(--pos); }
+.gc-metrics .m-v.neg { color: var(--neg); }
+.gc-metrics .m-v.warn { color: var(--warn); }
+.gc-metrics .m-v .trend { font-size: 12.5px; color: var(--fg-3); margin-left: 6px; }
+
+/* Trend section — chart + metrics explanation (overlay only) */
+.trend-section {
+  display: grid;
+  grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr);
+  gap: 24px;
+  padding: 20px 24px;
+  border-bottom: 1px solid var(--line-soft);
+  background: var(--card-2);
+}
+@media (max-width: 760px) { .trend-section { grid-template-columns: 1fr; } }
+.trend-chart-wrap { }
+.trend-chart-label {
+  font-size: 12px;
+  color: var(--fg-4);
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  margin-bottom: 8px;
+  font-weight: 600;
+}
+.trend-chart-wrap svg {
+  width: 100%;
+  height: auto;
+  display: block;
+  background: var(--card);
+  border: 1px solid var(--line-soft);
+  border-radius: 6px;
+}
+.trend-chart-foot {
+  font-size: 12px;
+  color: var(--fg-4);
+  margin-top: 6px;
+  font-style: italic;
+}
+.trend-metrics {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.tm-row {
+  background: var(--card);
+  border: 1px solid var(--line-soft);
+  border-radius: 6px;
+  padding: 10px 14px;
+}
+.tm-k {
+  font-size: 11.5px;
+  color: var(--fg-4);
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  margin-bottom: 4px;
+  font-weight: 600;
+}
+.tm-v {
+  font-family: "Inter", sans-serif;
+  font-size: 16.5px;
+  font-weight: 600;
+  color: var(--fg-h);
+  margin-bottom: 3px;
+}
+.tm-v.pos { color: var(--pos); }
+.tm-v.neg { color: var(--neg); }
+.tm-v.warn { color: var(--warn); }
+.tm-trend {
+  font-size: 13px;
+  color: var(--fg-2);
+  line-height: 1.45;
+}
+.pickup-timeline { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1px; background: var(--line-soft); border-bottom: 1px solid var(--line-soft); }
+.pickup-cell { background: var(--card); padding: 14px 18px; position: relative; min-height: 96px; }
+.pickup-cell .month { font-size: 11.5px; color: var(--fg-4); letter-spacing: 0.1em; margin-bottom: 8px; display: flex; justify-content: space-between; }
+.pickup-cell .stars { color: var(--warn); font-size: 11.5px; letter-spacing: 1px; }
+.pickup-cell .stars .off { color: var(--fg-4); }
+.pickup-cell .swatch-row { display: flex; gap: 4px; align-items: center; margin-bottom: 6px; }
+.pickup-cell .swatch { width: 10px; height: 10px; border-radius: 2px; display: inline-block; }
+.pickup-cell .char-names { font-size: 14px; color: var(--fg); font-weight: 500; margin-bottom: 4px; }
+.pickup-cell .tag { font-size: 11.5px; color: var(--fg-3); margin-left: 6px; font-weight: 400; }
+.pickup-cell .note { font-size: 13px; color: var(--fg-2); line-height: 1.45; }
+.pickup-cell.unknown { opacity: 0.55; }
+.pickup-cell.unknown .char-names { color: var(--fg-3); font-style: italic; }
+.char-list { padding: 4px 0; }
+.char-accordion { border-top: 1px solid var(--line-soft); }
+.char-accordion:first-child { border-top: 0; }
+.char-head { display: grid; grid-template-columns: 20px 1fr auto auto; gap: 14px; align-items: center; padding: 14px 22px; cursor: pointer; user-select: none; transition: background 0.12s; }
+.char-head:hover { background: var(--card-2); }
+.char-head .chev { width: 10px; height: 10px; border-right: 1.5px solid var(--fg-3); border-bottom: 1.5px solid var(--fg-3); transform: rotate(-45deg); transition: transform 0.2s; margin-left: 4px; }
+.char-accordion.open .char-head .chev { transform: rotate(45deg); }
+.char-head .c-name { font-size: 16px; font-weight: 600; color: var(--fg-h); }
+.char-head .c-name .c-alt { color: var(--fg-3); font-weight: 400; font-size: 13.5px; margin-left: 8px; font-family: "Inter", sans-serif; }
+.char-head .c-tags { display: flex; gap: 6px; flex-wrap: wrap; }
+.char-head .tag { font-size: 12px; color: var(--fg-2); padding: 2px 7px; border: 1px solid var(--line-strong); border-radius: 3px; background: var(--bg); }
+.role-badge { font-family: "Inter", sans-serif; font-size: 12px; font-weight: 600; letter-spacing: 0.05em; padding: 3px 8px; border-radius: 3px; color: #FBF6EA; }
+.role-badge.SS { background: var(--role-SS); }
+.role-badge.S  { background: var(--role-S); }
+.role-badge.A  { background: var(--role-A); }
+.role-badge.T2 { background: var(--role-T2); }
+.char-body { padding: 0 22px 22px 56px; display: grid; grid-template-columns: 1fr 1fr; gap: 14px 24px; }
+.char-splash {
+  grid-column: span 2;
+  width: 100%;
+  max-height: 520px;
+  object-fit: contain;
+  object-position: center;
+  border-radius: 6px;
+  border: 1px solid var(--line);
+  margin-bottom: 4px;
+  background: linear-gradient(135deg, #1a1a24 0%, #2a2438 100%);
+  display: block;
+  padding: 12px 0;
+}
+.char-splash-fallback {
+  grid-column: span 2;
+  width: 100%;
+  height: 120px;
+  border: 1px dashed var(--line-strong);
+  border-radius: 6px;
+  background: repeating-linear-gradient(
+    45deg, var(--line-soft), var(--line-soft) 6px,
+    var(--card-2) 6px, var(--card-2) 12px
+  );
+  color: var(--fg-4);
+  font-size: 12.5px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 4px;
+  letter-spacing: 0.05em;
+}
+.char-body .f-label { font-size: 11.5px; color: var(--fg-4); letter-spacing: 0.1em; text-transform: uppercase; margin-bottom: 5px; }
+.char-body .f-val { font-size: 14px; color: var(--fg); line-height: 1.55; }
+.char-body .f-val.placeholder { color: var(--fg-4); font-style: italic; }
+.user-eval { grid-column: span 2; display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; margin-top: 4px; }
+.eval-col { background: var(--bg); border-left: 3px solid; padding: 10px 12px 10px 13px; border-radius: 2px; min-height: 80px; }
+.eval-col.pos { border-color: var(--pos); }
+.eval-col.neg { border-color: var(--neg); }
+.eval-col.con { border-color: var(--warn); }
+.eval-col .e-label { font-size: 11.5px; letter-spacing: 0.08em; margin-bottom: 6px; text-transform: uppercase; }
+.eval-col.pos .e-label { color: var(--pos); }
+.eval-col.neg .e-label { color: var(--neg); }
+.eval-col.con .e-label { color: var(--warn); }
+.eval-col .e-val { font-size: 13.5px; color: var(--fg-2); line-height: 1.5; }
+.eval-col .e-val.placeholder { color: var(--fg-4); font-style: italic; }
+.insight-box { grid-column: span 2; background: var(--card-2); border-left: 3px solid var(--info); padding: 12px 16px; border-radius: 2px; margin-top: 4px; }
+.insight-box .i-label { font-size: 11.5px; letter-spacing: 0.1em; color: var(--info); margin-bottom: 6px; text-transform: uppercase; }
+.insight-box .i-val { font-size: 14px; color: var(--fg); line-height: 1.6; }
+.insight-box .i-val.placeholder { color: var(--fg-4); font-style: italic; }
+.wiki-btn { grid-column: span 2; display: inline-flex; align-items: center; gap: 6px; padding: 7px 12px; margin-top: 4px; border: 1px solid var(--line-strong); background: transparent; color: var(--fg-2); font-size: 12.5px; border-radius: 3px; cursor: pointer; text-decoration: none; transition: all 0.15s; width: fit-content; justify-self: start; }
+.wiki-btn:hover { color: var(--fg); border-color: var(--fg-3); }
+.wiki-btn .glyph { opacity: 0.7; }
+.insight-cards { display: grid; grid-template-columns: 1fr; gap: 12px; }
+.insight-card { background: var(--card); border: 1px solid var(--line); border-radius: 6px; padding: 18px 22px; display: grid; grid-template-columns: 40px 1fr auto; gap: 18px; align-items: start; }
+.insight-card .idx { font-family: "Inter", sans-serif; font-size: 22px; font-weight: 700; color: var(--fg-4); line-height: 1; padding-top: 2px; }
+.insight-card h3 { font-size: var(--h3); font-weight: 600; margin: 0 0 6px; color: var(--fg-h); }
+.insight-card p { margin: 0; font-size: 14px; color: var(--fg-2); line-height: 1.6; }
+.insight-card .sources { font-size: 11.5px; color: var(--fg-4); letter-spacing: 0.06em; text-align: right; line-height: 1.7; min-width: 140px; }
+.matrix-wrap { background: var(--card); border: 1px solid var(--line); border-radius: 6px; overflow-x: auto; }
+.matrix { width: 100%; border-collapse: collapse; font-size: 13.5px; }
+.matrix thead th { background: var(--card-2); font-size: 12px; letter-spacing: 0.1em; text-transform: uppercase; color: var(--fg-3); text-align: left; padding: 10px 14px; border-bottom: 1px solid var(--line-strong); font-weight: 500; }
+.matrix tbody td { padding: 12px 14px; border-bottom: 1px solid var(--line-soft); color: var(--fg-2); vertical-align: top; }
+.matrix tbody tr:last-child td { border-bottom: 0; }
+.matrix tbody td.row-label { color: var(--fg-h); font-weight: 500; font-size: 14px; }
+.matrix tbody tr:hover td { background: rgba(43, 36, 26, 0.03); }
+.dot { display: inline-block; width: 8px; height: 8px; border-radius: 50%; margin-right: 6px; vertical-align: middle; }
+.dot.full { background: var(--pos); }
+.dot.half { background: var(--warn); }
+.dot.none { background: var(--line-strong); }
+.dodont { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+.dodont .col { background: var(--card); border: 1px solid; border-radius: 6px; padding: 18px 22px; }
+.dodont .col.do   { border-color: rgba(94, 138, 74, 0.35); }
+.dodont .col.dont { border-color: rgba(181, 69, 69, 0.35); }
+.dodont .col h3 { font-size: 12.5px; letter-spacing: 0.12em; text-transform: uppercase; margin: 0 0 14px; }
+.dodont .col.do h3 { color: var(--pos); }
+.dodont .col.dont h3 { color: var(--neg); }
+.dodont ul { margin: 0; padding: 0; list-style: none; }
+.dodont ul li { padding: 8px 0 8px 22px; border-top: 1px solid var(--line-soft); font-size: 14px; color: var(--fg-2); line-height: 1.55; position: relative; }
+.dodont ul li:first-child { border-top: 0; }
+.dodont ul li::before { position: absolute; left: 0; top: 8px; font-size: 14.5px; line-height: 1.55; }
+.dodont .col.do ul li::before { content: "+"; color: var(--pos); }
+.dodont .col.dont ul li::before { content: "−"; color: var(--neg); }
+.dodont ul li strong { color: var(--fg); font-weight: 500; }
+.watchlist { background: var(--card); border: 1px solid var(--line); border-radius: 6px; padding: 8px 0; }
+.watch-item { display: grid; grid-template-columns: 60px 32px 1fr; gap: 14px; align-items: center; padding: 12px 22px; border-top: 1px solid var(--line-soft); }
+.watch-icon { width: 32px; height: 32px; border-radius: 7px; object-fit: cover; border: 1px solid var(--line-soft); background: var(--card-2); display: block; }
+.watch-icon-fallback {
+  width: 32px; height: 32px; border-radius: 7px;
+  border: 1px dashed var(--line-strong);
+  background: var(--card-2);
+  display: flex; align-items: center; justify-content: center;
+  font-size: 12.5px; color: var(--fg-4); font-weight: 600;
+}
+.watch-item:first-child { border-top: 0; }
+.watch-item .w-main .w-name { font-size: 15px; font-weight: 600; color: var(--fg-h); }
+.watch-item .w-main .w-game { font-size: 12px; color: var(--fg-3); margin-left: 8px; }
+.watch-item .w-main .w-why { font-size: 13.5px; color: var(--fg-2); margin-top: 3px; }
+.watch-item .w-when {
+  font-family: "Inter", sans-serif;
+  font-size: 15.5px;
+  font-weight: 700;
+  color: var(--info);
+  text-align: left;
+  font-variant-numeric: tabular-nums;
+  letter-spacing: 0;
+}
+.rpt-footer { margin-top: 64px; padding-top: 24px; border-top: 1px solid var(--line); display: grid; grid-template-columns: 2fr 1fr; gap: 40px; font-size: 13px; color: var(--fg-3); line-height: 1.7; }
+.rpt-footer h4 { font-size: 11.5px; letter-spacing: 0.12em; text-transform: uppercase; color: var(--fg-4); margin: 0 0 10px; font-weight: 500; }
+.rpt-footer ul { margin: 0; padding: 0 0 0 16px; }
+.rpt-footer ul li { margin-bottom: 4px; }
+.rpt-footer .sources-list span { color: var(--fg-2); }
+.sources-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 14px 18px;
+  margin-top: 4px;
+}
+.sources-grid .cat {
+  background: var(--card);
+  border: 1px solid var(--line-soft);
+  border-radius: 5px;
+  padding: 10px 12px;
+}
+.sources-grid .cat .cat-label {
+  font-size: 11px;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--fg-4);
+  margin-bottom: 6px;
+  font-weight: 600;
+}
+.sources-grid .cat .cat-item {
+  font-size: 13px;
+  color: var(--fg-2);
+  line-height: 1.55;
+}
+.legend-bar { display: flex; align-items: center; gap: 18px; padding: 10px 16px; background: var(--section); border: 1px solid var(--line); border-radius: 6px; margin-bottom: 18px; font-size: 12.5px; color: var(--fg-3); flex-wrap: wrap; }
+.legend-bar .lbl { color: var(--fg-4); letter-spacing: 0.1em; text-transform: uppercase; margin-right: 4px; }
+.legend-bar .item { display: inline-flex; align-items: center; gap: 6px; color: var(--fg-2); }
+.legend-bar .item .sw { width: 10px; height: 10px; border-radius: 2px; }
+.game-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 14px; }
+.gcb { text-align: left; width: 100%; background: var(--card); border: 1px solid var(--line); border-radius: 8px; padding: 0; cursor: pointer; color: inherit; font-family: inherit; transition: border-color 0.15s, transform 0.15s, background 0.15s; display: flex; flex-direction: column; }
+.gcb:hover { border-color: var(--info); background: var(--card-2); }
+.gcb:hover .gcb-arrow { color: var(--info); transform: translateX(2px); }
+.gcb-top { display: grid; grid-template-columns: auto 1fr auto; gap: 14px; align-items: center; padding: 16px 20px 14px; border-bottom: 1px solid var(--line-soft); }
+.gcb-idx { font-size: 12px; color: var(--fg-4); letter-spacing: 0.08em; }
+.gcb-title-wrap .gcb-title { font-size: 16px; font-weight: 500; color: var(--fg-2); letter-spacing: -0.005em; }
+.gcb-title-wrap .gcb-studio { font-size: 12px; color: var(--fg-3); margin-top: 3px; }
+.gcb-arrow { color: var(--fg-3); font-size: 18px; transition: color 0.15s, transform 0.15s; }
+.gcb-metrics { display: grid; grid-template-columns: repeat(3, 1fr); border-bottom: 1px solid var(--line-soft); }
+.gcb-m { padding: 12px 20px; border-right: 1px solid var(--line-soft); }
+.gcb-m:last-child { border-right: 0; }
+.gcb-m-k { font-size: 11px; color: var(--fg-4); letter-spacing: 0.08em; text-transform: uppercase; margin-bottom: 4px; }
+.gcb-m-v { font-family: "Inter", sans-serif; font-size: 15px; font-weight: 500; color: var(--fg); font-variant-numeric: tabular-nums; }
+.gcb-m-v.pos { color: var(--pos); }
+.gcb-m-v.neg { color: var(--neg); }
+.gcb-m-v.warn { color: var(--warn); }
+.gcb-timeline { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1px; background: var(--line-soft); }
+.gcb-tl { background: var(--card); padding: 10px 14px 11px; min-height: 60px; }
+.gcb:hover .gcb-tl { background: var(--card-2); }
+.gcb-tl.unknown { opacity: 0.5; }
+.gcb-tl-m { font-size: 11px; color: var(--fg-4); letter-spacing: 0.1em; margin-bottom: 5px; }
+.gcb-tl-sw { display: flex; gap: 3px; margin-bottom: 4px; }
+.gcb-tl-sw .sw { width: 9px; height: 9px; border-radius: 2px; }
+.gcb-tl-n { font-size: 13px; color: var(--fg-2); line-height: 1.4; overflow: hidden; text-overflow: ellipsis; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; }
+.gcb-foot { display: flex; justify-content: space-between; align-items: center; padding: 11px 20px; font-size: 12px; color: var(--fg-3); border-top: 1px solid var(--line-soft); }
+.gcb-foot .gcb-cta { color: var(--info); letter-spacing: 0.04em; }
+.detail-overlay { position: fixed; inset: 0; background: rgba(5, 8, 13, 0.7); backdrop-filter: blur(6px); -webkit-backdrop-filter: blur(6px); z-index: 100; display: flex; justify-content: center; padding: 40px 20px; animation: fadeIn 0.15s ease-out; }
+@keyframes fadeIn { from { opacity: 0; } to { opacity: 1; } }
+.detail-panel { width: 100%; max-width: 1120px; max-height: calc(100vh - 80px); background: var(--bg); border: 1px solid var(--line-strong); border-radius: 10px; display: flex; flex-direction: column; overflow: hidden; box-shadow: 0 30px 80px rgba(0,0,0,0.6); }
+.detail-topbar { display: flex; justify-content: space-between; align-items: center; padding: 14px 22px; border-bottom: 1px solid var(--line); background: var(--section); flex-shrink: 0; }
+.detail-breadcrumb { font-size: 12.5px; letter-spacing: 0.08em; }
+.detail-nav { display: flex; gap: 6px; }
+.dn-btn { background: transparent; color: var(--fg-2); border: 1px solid var(--line-strong); padding: 6px 12px; font-size: 12.5px; border-radius: 4px; cursor: pointer; transition: all 0.15s; word-break: keep-all; line-height: 1.35; }
+.dn-btn:hover { color: var(--fg); border-color: var(--fg-3); background: var(--card); }
+.dn-btn.dn-close { margin-left: 8px; }
+.dn-btn.dn-close:hover { color: var(--neg); border-color: var(--neg); }
+.detail-scroll { overflow-y: auto; flex: 1; scrollbar-width: thin; scrollbar-color: var(--line-strong) transparent; }
+.detail-scroll::-webkit-scrollbar { width: 10px; }
+.detail-scroll::-webkit-scrollbar-thumb { background: var(--line-strong); border-radius: 5px; }
+.detail-inner { padding: 28px 32px 40px; }
+.detail-inner .game-card { margin-bottom: 0; border: 1px solid var(--line); }
+
+/* ─────────── 반응형 · 태블릿 (≤960px) ─────────── */
+@media (max-width: 960px) {
+  :root { --h1: 26px; --h2: 21px; --h3: 17px; --body: 14.5px; }
+  html { scroll-padding-top: 188px; }
+  .page { padding: 0 24px 60px; }
+  .sticky-topbar { margin-left: -24px; margin-right: -24px; padding: 22px 24px 6px; }
+  .rpt-header { grid-template-columns: 1fr; gap: 14px; padding-bottom: 16px; margin-bottom: 20px; }
+  .rpt-header .month-badge { font-size: 24px; padding: 7px 14px 8px; }
+  .meta-row { justify-content: flex-start; text-align: left; gap: 18px 24px; flex-wrap: wrap; }
+  .toc { overflow-x: auto; -webkit-overflow-scrolling: touch; scrollbar-width: none; }
+  .toc::-webkit-scrollbar { display: none; }
+  .summary { padding: 18px 20px; }
+  .summary ol { grid-template-columns: repeat(2, 1fr); gap: 14px; }
+  .section-head { margin: 40px 0 16px; }
+  .gc-header { padding: 14px 18px; gap: 14px; }
+  .gc-metrics .m { padding: 12px 18px; }
+  .char-body { padding: 0 18px 18px 18px; grid-template-columns: 1fr; gap: 12px; }
+  .char-splash { grid-column: span 1; max-height: 420px; }
+  .char-splash-fallback { grid-column: span 1; }
+  .user-eval { grid-column: span 1; grid-template-columns: 1fr; gap: 8px; }
+  .insight-box, .wiki-btn { grid-column: span 1; }
+  .insight-card { grid-template-columns: 36px 1fr; padding: 16px 18px; gap: 14px; }
+  .insight-card .sources { grid-column: 1 / 3; min-width: 0; text-align: left; margin-top: 4px; }
+  .dodont { grid-template-columns: 1fr; }
+  .game-grid { grid-template-columns: 1fr; }
+  .rpt-footer { grid-template-columns: 1fr; gap: 28px; }
+  .sources-grid { grid-template-columns: repeat(2, 1fr); }
+  .detail-overlay { padding: 16px 8px; }
+  .detail-panel { max-height: calc(100vh - 32px); border-radius: 8px; }
+  .detail-inner { padding: 20px 18px 32px; }
+}
+
+/* ─────────── 반응형 · 모바일 (≤640px) ─────────── */
+@media (max-width: 640px) {
+  :root { --h1: 22px; --h2: 19px; --h3: 16px; --body: 14px; --small: 13px; --caption: 12px; }
+  html { scroll-padding-top: 167px; }
+  .page { padding: 0 16px 56px; }
+  .sticky-topbar { margin-left: -16px; margin-right: -16px; padding: 18px 16px 5px; box-shadow: 0 4px 10px -6px rgba(26, 20, 13, 0.18); }
+  .rpt-header { padding-bottom: 14px; margin-bottom: 16px; }
+  .rpt-header .title-row { gap: 10px; }
+  .rpt-header .month-badge { font-size: 20px; padding: 6px 12px 7px; border-radius: 6px; }
+  .rpt-header h1 { font-size: 20px; line-height: 1.25; }
+  .meta-row { gap: 10px 18px; font-size: 12px; }
+  .meta-row .v { font-size: 13.5px; }
+  .meta-row .k { margin-bottom: 2px; }
+  .toc { padding: 3px; font-size: 12px; border-radius: 5px; margin-bottom: 18px; }
+  .toc a { padding: 6px 8px; }
+  .summary { padding: 16px 16px; margin-bottom: 28px; }
+  .summary ol { grid-template-columns: 1fr; gap: 12px; }
+  .summary ol li { gap: 12px; }
+  .summary ol li .num { font-size: 22px; }
+  .summary ol li .txt { font-size: 14px; }
+  .section-head { flex-wrap: wrap; gap: 6px 12px; margin: 32px 0 14px; padding-bottom: 10px; }
+  .section-head .hint { margin-left: 0; flex-basis: 100%; }
+  .gc-header { grid-template-columns: auto 1fr; padding: 12px 14px; gap: 10px; }
+  .gc-header .gc-idx { width: auto; }
+  .gc-header .gc-version { grid-column: 1 / 3; text-align: left; padding-top: 8px; margin-top: 2px; border-top: 1px solid var(--line-soft); }
+  .gc-header .gc-studio { display: block; margin-left: 0; margin-top: 2px; }
+  .gc-metrics { grid-template-columns: 1fr; }
+  .gc-metrics .m { padding: 10px 14px; border-right: 0; border-bottom: 1px solid var(--line-soft); }
+  .gc-metrics .m:last-child { border-bottom: 0; }
+  .trend-section { padding: 14px 14px; gap: 14px; }
+  .pickup-timeline { grid-template-columns: 1fr; gap: 1px; }
+  .pickup-cell { min-height: 0; padding: 12px 14px; }
+  .char-head { grid-template-columns: 14px 1fr auto; gap: 8px 10px; padding: 11px 14px; }
+  .char-head .chev { width: 8px; height: 8px; margin-left: 2px; }
+  .char-head .c-name { font-size: 15px; min-width: 0; }
+  .char-head .c-name .c-alt { display: block; margin-left: 0; margin-top: 2px; font-size: 12.5px; }
+  .char-head .c-tags { grid-column: 2 / 4; grid-row: 2; gap: 4px; }
+  .char-head .c-tags .tag { font-size: 11.5px; padding: 1px 6px; }
+  .char-head .role-badge { justify-self: end; align-self: start; }
+  .char-body { padding: 0 14px 16px; gap: 10px 0; }
+  .char-splash { max-height: 340px; padding: 8px 0; }
+  .char-body .f-val { font-size: 13.5px; }
+  .eval-col { padding: 9px 11px 9px 12px; min-height: 0; }
+  .insight-card { grid-template-columns: 32px 1fr; padding: 14px 16px; gap: 10px 12px; }
+  .insight-card .idx { font-size: 18px; padding-top: 3px; }
+  .insight-card h3 { font-size: 15.5px; }
+  .insight-card p { font-size: 13.5px; }
+  .matrix { font-size: 12.5px; }
+  .matrix thead th, .matrix tbody td { padding: 8px 10px; }
+  .dodont .col { padding: 14px 16px; }
+  .watch-item { grid-template-columns: 28px 1fr auto; gap: 10px; padding: 10px 14px; }
+  .watch-item .w-main .w-game { display: block; margin-left: 0; margin-top: 2px; }
+  .watch-item .w-when { font-size: 13.5px; justify-self: end; text-align: right; }
+  .watch-icon, .watch-icon-fallback { width: 28px; height: 28px; }
+  .legend-bar { gap: 10px; padding: 8px 12px; }
+  .rpt-footer { margin-top: 44px; padding-top: 20px; gap: 24px; }
+  .sources-grid { grid-template-columns: 1fr; gap: 10px; }
+  .game-grid { gap: 10px; }
+  .gcb-top { padding: 14px 16px 12px; gap: 10px; }
+  .gcb-metrics { grid-template-columns: 1fr; }
+  .gcb-m { padding: 10px 16px; border-right: 0; border-bottom: 1px solid var(--line-soft); }
+  .gcb-m:last-child { border-bottom: 0; }
+  .gcb-timeline { grid-template-columns: 1fr; }
+  .gcb-tl { min-height: 0; padding: 10px 14px; }
+  .gcb-foot { padding: 10px 16px; }
+  .detail-overlay { padding: 0; }
+  .detail-panel { max-height: 100vh; height: 100vh; border-radius: 0; border: 0; box-shadow: none; }
+  .detail-topbar { padding: 10px 14px; }
+  .detail-breadcrumb { font-size: 11.5px; }
+  .detail-nav { gap: 4px; }
+  .detail-nav .dn-btn { padding: 5px 9px; font-size: 11.5px; }
+  .detail-inner { padding: 16px 12px 28px; }
+}
+</style>
+</head>
+<body>
+<div id="root"></div>
+<script src="https://unpkg.com/react@18.3.1/umd/react.development.js" crossorigin></script>
+<script src="https://unpkg.com/react-dom@18.3.1/umd/react-dom.development.js" crossorigin></script>
+<script src="https://unpkg.com/@babel/standalone@7.29.0/babel.min.js" crossorigin></script>
+<script type="text/babel" data-presets="react">
+
+
+/* =========================================================
+   DATA — 2026.11 기준 (OCT·NOV 2개월 GACHAREVENUE(ennead.cc) 기준 · 중국 Android 추정 포함 / 트래커 전환으로 08~10호와 축이 다름)
+   ========================================================= */
+
+const REPORT_META = {
+  month: "2026.11", issued: "2026.12.02",
+  gamesAnalyzed: 7, charactersAnalyzed: 8,
+  issue: "VOL.09",
+};
+
+const TOP_TRENDS = [
+  {
+    title: "스타레일 $57.05M — 서비스 이래 최고, 13위에서 단숨에 1위. 환원과 과금 대상을 같은 패치에 묶었다",
+    detail: "10월 신규 5성 없이 $14.5M·13위까지 내려앉았던 스타레일이 11/11 v4.7 「지금, 뭇별을 웃음으로」 한 번으로 $57.05M을 찍고 월간 1위에 올랐다(+293%). 구조가 정교하다 — 로그인만 하면 한정 5성 3종(아케론·단항·음월·경원) 중 1명을 무료로 주는데, 같은 패치에서 신설된 기존 캐릭터 육성 시스템 「기연 성혼」의 첫 대상이 정확히 그 세 캐릭터다. 즉 공짜로 받은 캐릭터를 쓸 만하게 만들려면 새 시스템에 과금해야 한다. 여기에 세계관 최상위 존재 에이언즈를 처음 플레이어블로 내놓은 「에이언즈☆아하」와 최대 8,700 성옥짜리 코스튬 가챠가 얹혔다. 10월 리포트가 '환원 다음 달에 살 것을 주지 않으면 환원 비용만 지출된다'고 지적했는데, 호요버스는 한 달 만에 그보다 나은 답을 냈다 — 환원과 과금 대상을 같은 패치 안에 넣은 것이다.",
+  },
+  {
+    title: "니케 4주년의 지연 폭발 — $15.8M → $39.8M(+152%). 10월호의 '11월에 확인될 것'이 수치로 맞았다",
+    detail: "10/29 개막한 4주년은 10월에 사흘만 반영돼 +21%에 그쳤고, 본 리포트는 '실질 반등 폭은 11월 수치에서 확인해야 한다'고 적었다. 결과는 $39.8M·전체 2위로, 7월 여름 성수기($27.45M)마저 크게 넘어선 서비스 상위권 기록이다. 11월에는 4주년 환원의 잔여분 위에 홍련: 신살(11/5~11/26)과 스카이(11/19~)를 2주 간격으로 얹어 수요를 끊지 않았다. 주년을 월말에 걸면 당월 지표는 손해지만, 다음 달 배너 편성이 촘촘하면 손실이 아니라 이연일 뿐이라는 것이 확인됐다 — 다만 그것은 '다음 달에 살 것이 계속 있었기 때문'이지 주년 자체의 관성이 아니다.",
+  },
+  {
+    title: "같은 회사 세 타이틀이 정반대로 갈렸다 — 원신 +38% · 스타레일 +293% · 젠레스 −49%",
+    detail: "10월에 HoYo 3사가 동시 공백에 빠졌던 것과 달리, 11월엔 셋의 방향이 완전히 엇갈렸다. 원신은 11/4 v7.2 「종말의 서막」으로 미탸를 내며 +38.1%($37.98M) — 미탸는 기존 초전도를 「별 초전도」로 전환하는 두 번째 발동자로, 7월 산드로네 출시 당시 '발동자가 1명뿐이라 신규 규칙이 곧 강매'라던 비판을 넉 달 만에 회수한 카드다. 반면 젠레스는 v3.3 후반 세베리안 로웰이 11/11로 밀리며 −48.6%($7.4M)까지 내려갔다. 포트폴리오가 동시에 무너지지도, 동시에 오르지도 않는다 — 결국 각 타이틀의 그 달 편성이 전부다.",
+  },
+];
+
+const PICKUP_LEGEND = [
+  { key: "f",  color: "#FF9FC9", label: "여캐 신규" },
+  { key: "m",  color: "#7DCFFF", label: "남캐 신규" },
+  { key: "r",  color: "#8B95A3", label: "복각" },
+  { key: "x",  color: "#BB9AF7", label: "혼합" },
+  { key: "u",  color: "#3A3A3A", label: "자료 미확보" },
+];
+
+const PK = { f: "#FF9FC9", m: "#7DCFFF", r: "#8B95A3", x: "#BB9AF7", u: "#3A3A3A" };
+
+const GAMES = [
+  /* ============ 원신 ============ */
+  {
+    idx: "G1",
+    icon: "https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/8d/7c/a8/8d7ca8b3-b2b6-b321-269d-99ed904989ea/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+    title: "원신 (Genshin Impact)",
+    studio: "HoYoverse",
+    version: "v7.2 「종말의 서막」 전반 (11/4–11/24) · 후반 (11/24–12/15)",
+    period: "2026.11 대상 · 스네즈나야 동부 개방",
+    revenueTrend: [
+      { month: "OCT", value: 27.5, label: "스커크 복각" },
+      { month: "NOV", value: 38.0, label: "미탸+푸리나복각" },
+    ],
+    metrics: [
+      { k: "신규 출시", v: "2", trend: "(남1 · 미탸) + (여1 · 발레리 4성) + 복각 3종", tone: "" },
+      { k: "매출 추세", v: "△ +38.1%", trend: "$27.5M → $38.0M (월간 3위)", tone: "pos" },
+      { k: "메타 변화", v: "높음", trend: "「별 초전도」 두 번째 발동자 추가", tone: "warn" },
+    ],
+    pickup: [
+      { month: "SEP (v7.1 전반)", stars: 5, tags: [PK.f, PK.r], chars: "베스나·보댜니차 신규 (9/23) · 6주년 한정 5성 선택권", tag: "여캐 2종+6주년", note: "사상 첫 한정 5성 선택권(6종 중 1택) + 원석 1,600. 「별 확산」 생태계 완성으로 +30.8%, 1위 복귀." },
+      { month: "OCT (v7.1 후반)", stars: 1, tags: [PK.r], chars: "스커크·에스코피에 복각 (10/13) · 신규 5성 없음", tag: "복각 전용", note: "6주년 환원으로 원석을 소진한 유저층에 복각만 제시해 −48.2%. 명조에 역전당하며 3위로 내려앉았다." },
+      { month: "NOV (v7.2 전반)", stars: 4, tags: [PK.m, PK.r], chars: "미탸 신규 (11/4) · 발레리(4성 신규) · 푸리나 복각 · 자백·린네아 복각(후반 11/24)", tag: "남캐+복각 3종", note: "11/4 v7.2 「종말의 서막」으로 스네즈나야 동부를 개방하고 번개 법구 5성 미탸를 냈다. 미탸는 기존 초전도를 「별 초전도」로 전환하는 두 번째 발동자이자, 4성 번개 한손검 발레리(보호막 + 번개 피해 증가)와 세트로 묶였다. 전반 푸리나 복각, 후반(11/24~) 자백·린네아 복각 + 나타 캐릭터 묶음 기원. 월초 개막 덕에 당월 반영이 온전해 $27.5M→$38.0M(+38.1%)." },
+    ],
+    characters: [
+      {
+        name: "Mitya", nameKo: "미탸",
+        tags: ["신규", "남성", "번개(Electro)", "법구", "한정 5성"], role: "T0",
+        fields: {
+          설정: "v7.2 「종말의 서막」의 신규 5성. 일곱 나라가 스네즈나야에 모이는 서사의 중심에 배치됐고, 같은 패치에서 스네즈나야 동부 지역이 열렸다. 8월 오데트(발레)·9월 베스나(겨울군)에 이어 설국 서사를 잇는 세 번째 축이며, 이번 호 7개 게임을 통틀어 유일한 남성 신규 5성이다.",
+          속성: "번개(Electro) · 법구 · 「별 초전도」 전환형 딜러 · 한정 5성",
+          전투: "핵심은 '기존 초전도 반응을 「별 초전도」로 바꾸고 그 피해량을 끌어올린다'는 한 줄이다. 「별 초전도」는 7월 v6.7에서 산드로네와 함께 신설된 반응인데, 당시에는 산드로네만 발동할 수 있어 '신규 규칙이 곧 신규 강매'라는 비판을 받았다. 미탸는 넉 달 만에 추가된 두 번째 발동 경로다. 동반 출시된 4성 발레리가 보호막과 번개 원소 피해 증가를 제공해, 5성·4성을 한 세트로 묶어 번개 축 진입 비용을 낮췄다.",
+          연출: "법구를 다루는 정적인 동작선에 설국·종말 모티프를 얹었고, 별 초전도 전환 시 기존 초전도 이펙트가 성상(星狀)으로 덮이는 연출로 '반응을 덮어쓴다'는 설계를 시각화했다.",
+          성능: "T0. 별 초전도 파티의 두 번째 축으로서 산드로네 미보유자에게 새 진입로를 열어 줬고, 산드로네 보유자에게는 파티 확장 수단이 됐다. 발레리가 4성으로 동반돼 F2P 접근성도 확보했다.",
+          매출: "$27.5M→$38.0M(+38.1%), 월간 3위. 11/4 월초 개막이라 당월 반영이 온전했던 것이 수치에 크게 작용했다 — 10월이 복각 전용 페이즈(−48.2%)로 바닥을 친 직후라는 기저 효과도 있다. 다만 같은 달 스타레일($57.05M)·니케($39.8M)에 밀려 3위에 머물렀고, 신규 국가 개방이 있었던 8월($38.4M)과 거의 같은 수준이다.",
+        },
+        eval: {
+          pos: "7월 이후 묶여 있던 「별 초전도」의 두 번째 발동 경로를 열어 기존 비판을 정면으로 회수, 4성 발레리와 세트 편성으로 진입 비용 완화, 월초 개막으로 당월 반영 온전, 설국 서사와 스네즈나야 동부 개방의 연결",
+          neg: "신규 반응이 아니라 기존 반응의 '전환'이라 메타 충격은 7월·9월만 못함, 법구 번개 슬롯의 기존 캐릭터와 경쟁, 남성 5성의 배너 동력 한계",
+          con: "①넉 달 동안 발동자를 1명으로 묶어 둔 운영 자체에 대한 사후 성토 ②v7.2 후반이 복각(자백·린네아) + 나타 묶음 기원뿐이라 후반 밀도가 낮다는 지적 ③스네즈나야를 세 버전(7.0·7.1·7.2)에 걸쳐 나눠 여는 전개에 대한 피로",
+        },
+        insight: "7월 리포트가 Don't로 제시한 '신규 반응·상태의 발동자를 1명으로 두지 마라'를 호요버스가 넉 달 뒤 스스로 교정한 사례다. 중요한 것은 교정의 방식이다 — 산드로네를 하향하거나 반응 규칙을 바꾼 것이 아니라, 발동 경로를 가진 새 캐릭터를 팔았다. 즉 '병목을 푸는 일' 자체를 상품으로 만든 것이다. 우리 프로젝트에서도 접근 경로가 좁은 메커니즘을 냈다면, 그 병목을 해소하는 후속 캐릭터는 사과가 아니라 다음 분기의 매출 카드로 설계할 수 있다. 단, 그 간격이 넉 달이나 벌어지면 그사이 쌓인 불신은 매출과 별개로 남는다는 점도 함께 봐야 한다.",
+        wiki: "https://genshin-impact.fandom.com/wiki/Mitya",
+        image: "https://static.wikia.nocookie.net/gensin-impact/images/4/48/Character_Mitya_Full_Wish.png/revision/latest?cb=20261104022843",
+      },
+    ],
+  },
+
+  /* ============ 붕괴: 스타레일 ============ */
+  {
+    idx: "G2",
+    icon: "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/2d/6c/39/2d6c393e-a07e-38e7-a077-aedf44c476cd/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+    title: "붕괴: 스타레일 (Honkai: Star Rail)",
+    studio: "HoYoverse",
+    version: "v4.7 「지금, 뭇별을 웃음으로」 (11/11–)",
+    period: "2026.11 대상 · 서비스 이래 최고 매출 · 월간 1위",
+    revenueTrend: [
+      { month: "OCT", value: 14.5, label: "펄 연장+복각" },
+      { month: "NOV", value: 57.1, label: "아하+기연 성혼" },
+    ],
+    metrics: [
+      { k: "신규 출시", v: "1", trend: "(여1 · 에이언즈☆아하) + 복각 6종", tone: "" },
+      { k: "매출 추세", v: "△ +293.4%", trend: "$14.5M → $57.1M (13위 → 1위)", tone: "pos" },
+      { k: "메타 변화", v: "매우 높음", trend: "기존 캐릭터 육성 시스템 「기연 성혼」 신설", tone: "warn" },
+    ],
+    pickup: [
+      { month: "SEP (v4.5 2페이즈 → v4.6)", stars: 4, tags: [PK.x, PK.r], chars: "어벤츄린·웨이브플레어(9/12) · 펄 신규 (9/28)", tag: "이격+오리지널", note: "이격 4연속을 찍은 뒤 9/28 오리지널 신규 펄로 전환. 펄은 버전 전 기간 단독 배너라는 이례적 편성." },
+      { month: "OCT (v4.6 2페이즈)", stars: 1, tags: [PK.r], chars: "펄 배너 연장 · 천야·블레이드 복각 (10/21) · 신규 없음", tag: "복각 교체만", note: "6주 단일 버전의 후반 3주를 복각 교체 하나로 넘겨 −55.5%, 13위로 톱10에서 이탈. 서비스 이래 최저 수준." },
+      { month: "NOV (v4.7)", stars: 5, tags: [PK.f, PK.r], chars: "에이언즈☆아하 신규 (11/11) · 은랑 LV.999·스파키·효광 복각(전반) · 아케론·단항·음월·경원 복각(후반) · 한정 5성 1택 무료 지급", tag: "여캐+복각 6종", note: "11/11 v4.7은 ①세계관 최상위 존재 에이언즈를 처음 플레이어블로 낸 「에이언즈☆아하」 ②로그인만 하면 아케론·단항·음월·경원 중 1명 + 해당 캐릭터의 기연 성혼 1개 무료 ③기존 캐릭터 육성 시스템 「기연 성혼」 신설 ④최대 8,700 성옥 코스튬 가챠 「환상의 쇼타임」 ⑤복각 6종을 한 버전에 몰아넣었다. 국내 보도 기준 업데이트 이틀 만에 구글플레이 매출 50계단 이상 상승해 3위. 월 매출 $14.5M→$57.1M(+293.4%)으로 서비스 이래 최고, 월간 1위." },
+    ],
+    characters: [
+      {
+        name: "Aeon ☆ Aha", nameKo: "에이언즈☆아하",
+        tags: ["신규", "여성", "양자", "환락(Elation)", "한정 5성"], role: "T0",
+        fields: {
+          설정: "환락의 성좌 「아하」. 붕괴: 스타레일 세계관에서 가장 상위에 있는 신적 존재 에이언즈가 플레이어블 캐릭터로 합류한 첫 사례다. 6월부터 9월까지 이어진 이격 4연속, 10월의 신규 공백을 끊는 카드로 배치됐으며, 버전명 「지금, 뭇별을 웃음으로」가 그대로 이 캐릭터의 테마다.",
+          속성: "양자(Quantum) · 환락(Elation) · 한정 5성",
+          전투: "전투 중 쌓이는 「원력」을 소모해 필살기를 발동하는 구조다. 9월 펄(얼음·환락)에 이어 환락 축을 다시 보강하지만 속성이 달라 직접 경쟁보다는 환락 파티 내 선택지를 넓히는 배치다. 같은 버전에 신설된 「기연 성혼」은 아하가 아니라 복각 대상인 기존 캐릭터(아케론·단항·음월·경원)에 먼저 적용된다.",
+          연출: "에이언즈라는 격에 맞춰 연출 스케일을 키웠고, 코스튬 가챠 「환상의 쇼타임」과 '스타피스 페스티벌' 이벤트가 같은 테마로 묶였다. 교환 목록에 5성 초구가 추가되는 등 버전 전체가 축제 콘셉트다.",
+          성능: "T0 평가. 다만 이번 버전의 체감 핵심은 아하 단독 성능보다 '기연 성혼 + 무료 한정 5성 선택' 조합에 있다는 평가가 많다. 전용 광추와 1돌 중 무엇을 먼저 가져갈지는 기연 성혼 돌파 계획에 따라 달라진다는 공략이 다수다.",
+          매출: "$14.5M→$57.1M(+293.4%), 서비스 이래 최고이자 월간 1위. 10월이 신규 공백으로 13위($14.5M)까지 내려간 직후라 기저 효과가 크지만, 절대값 자체가 7월 Fate 콜라보($43.1M)를 크게 넘어섰다. 국내에서는 업데이트 이틀 만에 구글플레이 매출 순위가 50계단 이상 올라 3위를 기록했다.",
+        },
+        eval: {
+          pos: "에이언즈 최초 플레이어블이라는 세계관적 사건, 무료 한정 5성 선택 지급의 파격, 기연 성혼으로 기존 캐릭터에 새 성장 여지 부여, 복각 6종으로 버전 밀도 확보, 10월 공백을 한 달 만에 뒤집은 반등 폭",
+          neg: "기연 성혼 도입으로 기존 캐릭터의 '완성' 기준이 올라가 장기 부담 증가, 코스튬 가챠 최대 8,700 성옥에 대한 가격 저항, 환락 슬롯이 두 달 만에 다시 보강돼 중복감",
+          con: "①무료로 준 세 캐릭터가 곧 기연 성혼의 첫 대상이라 '공짜로 주고 강화를 팔았다'는 설계 지적 ②기연 성혼이 사실상 신규 돌파 단계로 작동해 과금 상한이 올라갔다는 우려 ③에이언즈를 플레이어블로 내린 것이 세계관의 격을 깎는다는 반발",
+        },
+        insight: "10월 리포트의 교훈은 '환원 다음 달에 살 것을 주지 않으면 환원 비용만 지출된다'였다. 스타레일 v4.7은 그 한 수 앞을 갔다 — 환원과 과금 대상을 아예 같은 패치에 넣었다. 무료로 받은 캐릭터가 곧 신규 육성 시스템의 첫 대상이므로, 환원을 수령하는 행위 자체가 과금 동선의 시작점이 된다. 우리 프로젝트의 대형 환원을 설계할 때, 무엇을 주느냐보다 '그것을 받은 유저가 다음에 무엇을 사야 하는가'를 같은 패치 안에서 정의해 두어야 한다. 다만 대가도 분명하다 — 기존 캐릭터의 완성 기준을 올리는 시스템은 로스터가 넓은 유저일수록 부담이 커지므로, 장기 리텐션과 단월 매출을 맞바꾸는 선택이 될 수 있다.",
+        wiki: "https://honkai-star-rail.fandom.com/wiki/Aeon_%E2%98%86_Aha",
+        image: "https://static.wikia.nocookie.net/houkai-star-rail/images/5/54/Character_Aeon_%E2%98%85_Aha_Splash_Art.png/revision/latest?cb=20261111040557",
+      },
+    ],
+  },
+
+  /* ============ 젠레스 존 제로 ============ */
+  {
+    idx: "G3",
+    icon: "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/d9/b1/fe/d9b1fe54-032f-a20c-4d67-06c40325c554/AppIcon-1x_U007emarketing-0-8-0-85-220-0.png/512x512bb.jpg",
+    title: "젠레스 존 제로 (Zenless Zone Zero)",
+    studio: "HoYoverse",
+    version: "v3.3 「다시 하늘을 향해」 후반 (11/11–12/1)",
+    period: "2026.11 대상 · HoYo 3사 중 유일한 하락",
+    revenueTrend: [
+      { month: "OCT", value: 14.4, label: "록시+피닉스" },
+      { month: "NOV", value: 7.4, label: "세베리안" },
+    ],
+    metrics: [
+      { k: "신규 출시", v: "1", trend: "(여1 · 세베리안 로웰) + 복각", tone: "" },
+      { k: "매출 추세", v: "▽ −48.6%", trend: "$14.4M → $7.4M (서비스 최저 구간)", tone: "neg" },
+      { k: "메타 변화", v: "중간", trend: "바람 강공 보강 · 피격 자동 회피 반격", tone: "" },
+    ],
+    pickup: [
+      { month: "SEP (v3.2 전반)", stars: 2, tags: [PK.f, PK.r], chars: "클라렛·플린트 (9/9) · 남궁우 복각 · 록시 (9/30)", tag: "여캐 2종+복각", note: "2주년 환원이 끝난 지갑을 열지 못하고 −54.5%로 톱10 탈락. 2주년 직전인 6월 수준으로 복귀했다." },
+      { month: "OCT (v3.2 후반 → v3.3 전반)", stars: 4, tags: [PK.f, PK.r], chars: "록시·이프리타·프라이스(9/30 개막) · 피닉스 레파엘라 (10/21) · 복각 2종", tag: "여캐 2종+복각 2종", note: "록시의 이연분 + 피닉스가 합산돼 +39.1%, 호요버스 3사 중 유일하게 반등했다. 다만 11위로 여전히 톱10 밖." },
+      { month: "NOV (v3.3 후반)", stars: 2, tags: [PK.f, PK.r], chars: "세베리안 로웰 신규 (11/11) · 복각", tag: "여캐+복각", note: "v3.3이 10/21 개막한 긴 버전이라 11월에는 후반 세베리안 로웰 하나만 남았다. 10월의 록시·피닉스 이연분이 소진되고 신규가 월 중순에 1명뿐이라 $14.4M→$7.4M(−48.6%). 7월 2주년($35.9M) 대비 5분의 1 수준이며, 2주년 직전인 6월($9.7M)보다도 낮다. 7월에 도입한 신규 속성 「루멘」의 확장 로드맵은 넉 달째 멈춰 있다." },
+    ],
+    characters: [
+      {
+        name: "Severian Lowell", nameKo: "세베리안 로웰",
+        tags: ["신규", "여성", "바람(Wind)", "강공", "대검", "한정 S급"], role: "S",
+        fields: {
+          설정: "치안국·도시 관리부 소속의 S급 에이전트. 대검을 쓰며 전용 W엔진은 「금단의 감옥」이다. 10/21 개막한 v3.3 「다시 하늘을 향해」의 후반(11/11) 간판으로, 전반의 피닉스 레파엘라(불·이상)와 속성·특성을 모두 어긋나게 배치했다.",
+          속성: "바람(Wind) · 강공 · 대검 · 베기 공격 타입 · 한정 S급",
+          전투: "피격 시 게이지를 소모해 자동으로 회피한 뒤 반격하는 것이 핵심이다. 회피로 게이지를 채우고 평타 홀드로 소모하는 순환 구조이며, 특정 스킬이 적중하면 에너지를 모아 연속 베기로 터뜨린다. 핵심 패시브 「끝 없이 도는 바람」은 치명타 피해와 주는 피해를 올리고 파티에 다른 바람 속성 캐릭터가 있으면 추가로 증가하며, 공격 명중 시 대상의 바람 속성 저항을 15% 무시한다. 즉 9월 록시(바람 격파)와 묶이도록 설계된 바람 파티 전용 강공이다.",
+          연출: "대검 베기의 묵직한 타격감에 자동 회피 → 즉시 반격으로 이어지는 연출이 특징으로, 조작 부담을 낮추면서 공방 전환의 리듬을 살렸다.",
+          성능: "S급. 바람 강공 슬롯에서 상위권이고 록시와의 시너지가 명확하지만, 신규 속성이나 신규 특성을 수반하지 않아 메타를 바꾸는 카드는 아니다.",
+          매출: "$14.4M→$7.4M(−48.6%). 세베리안 로웰의 설계 문제라기보다 편성 문제다 — v3.3이 10/21 개막한 긴 버전이라 11월에는 후반 신규 1명만 남았고, 그마저 11/11로 월 중순이었다. 10월을 끌어올린 록시·피닉스의 이연분이 소진되자 바닥이 드러났다. 7월 2주년 $35.9M의 5분의 1, 2주년 직전인 6월 $9.7M보다도 낮은 수준이다.",
+        },
+        eval: {
+          pos: "자동 회피 반격으로 조작 진입장벽을 낮춘 설계, 록시와 묶이는 바람 파티의 완성재, 바람 저항 15% 무시로 속성 파티 가치 상승, 전반 피닉스와 속성·특성을 어긋나게 배치한 편성",
+          neg: "신규 속성·특성이 없어 메타 영향력 제한적, 바람 파티 미보유자에게는 진입 비용이 큼, 11/11 출시로 당월 반영이 절반",
+          con: "①한 버전(10/21~12/1)에 신규 2명을 배치했으나 둘 다 월 경계에 걸려 두 달 모두 지표가 깎인 편성 ②신규 속성 「루멘」(7월) 확장 로드맵이 넉 달째 정지 ③2주년 이후 4개월 연속 하락 추세에 대한 운영 신뢰 문제",
+        },
+        insight: "젠레스의 6개월 궤적($9.7M → 35.9 → 25.3 → 11.5 → 16.0 → 7.4)은 '주년으로 끌어올린 체급은 유지 장치가 없으면 주년 이전보다 더 내려간다'는 것을 보여준다. 2주년에 유입된 신규·복귀 유저를 붙들 장치 — 신규 속성 루멘의 확장, 장기 육성 목표, 복귀 유저용 콘텐츠 — 가 넉 달째 나오지 않았고, 매달 S급 1명을 파는 것 외의 수단이 없다. 같은 달 스타레일이 「기연 성혼」이라는 기존 캐릭터 재육성 시스템으로 +293%를 만든 것과 정확히 대비된다. 우리 프로젝트에서 주년을 설계할 때는 '그날의 환원'과 함께 '그 뒤 6개월을 지탱할 장기 목표'를 같은 로드맵에 넣어야 한다.",
+        wiki: "https://zenless-zone-zero.fandom.com/wiki/Severian_Lowell",
+        image: "https://static.wikia.nocookie.net/zenless-zone-zero/images/2/27/Agent_Severian_Lowell_Portrait.png/revision/latest?cb=20261021043439",
+      },
+    ],
+  },
+
+  /* ============ 명조: 워더링 웨이브 ============ */
+  {
+    idx: "G4",
+    icon: "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/a4/16/88/a4168878-fd78-9c5c-4c8a-6aa4f64c53b6/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+    title: "명조: 워더링 웨이브 (Wuthering Waves)",
+    studio: "Kuro Games",
+    version: "v3.8 「아득한 꿈속, 잔잔히 스러진 백합」 전반 (11/12–12/3)",
+    period: "2026.11 대상 · 신 연방 프롤로그",
+    revenueTrend: [
+      { month: "OCT", value: 29.9, label: "쇄명(심호 이연)" },
+      { month: "NOV", value: 12.5, label: "릴리" },
+    ],
+    metrics: [
+      { k: "신규 출시", v: "1", trend: "(여1 · 릴리) + 시그리카·구원 복각", tone: "" },
+      { k: "매출 추세", v: "▽ −58.3%", trend: "$29.9M → $12.5M (10월 고점의 반작용)", tone: "neg" },
+      { k: "메타 변화", v: "중간", trend: "회절 힐러 + 단꿈·악몽 상태 전환", tone: "" },
+    ],
+    pickup: [
+      { month: "SEP (v3.6 후반 → v3.7 전반)", stars: 3, tags: [PK.x, PK.r], chars: "경연 (9/10) · 여우의 별자리 (9/30) · 복각 4종", tag: "남캐+여캐 혼합", note: "속성·무기·성별을 모두 어긋나게 편성했음에도 −23.8%. 여우의 별자리가 9/30 출시라 매출이 전량 10월로 이연됐다." },
+      { month: "OCT (v3.7 후반)", stars: 5, tags: [PK.f, PK.r], chars: "쇄명 (10/21) · 린네·루실라 복각 · 여우의 별자리 이연분", tag: "여캐+복각 2종", note: "이연분과 쇄명이 합산되며 +53.0%, 전체 2위로 원신을 추월했다. 콜라보도 주년도 없이 오리지널 신규만으로 달성한 2위." },
+      { month: "NOV (v3.8 전반)", stars: 2, tags: [PK.f, PK.r], chars: "릴리 신규 (11/12) · 시그리카·구원 복각 · 양양·현령·수수·히유키 복각(후반 12/3)", tag: "여캐+복각 2종", note: "11/12 v3.8 「아득한 꿈속, 잔잔히 스러진 백합」으로 차기 지역 '신 연방' 프롤로그를 열고 회절 속성 권총 5성 릴리를 냈다. 10월 $29.9M은 9월 말 개막분의 이연이 합산된 고점이었고, 11월은 그 반작용 + 서포터형 신규라는 체급 차이가 겹쳐 $12.5M(−58.3%)으로 되돌아왔다. 후반(12/3)은 복각 4종으로 구성돼 신규가 없다." },
+    ],
+    characters: [
+      {
+        name: "Lily", nameKo: "릴리",
+        tags: ["신규", "여성", "회절(Spectro)", "권총", "힐러", "한정 5성"], role: "S",
+        fields: {
+          설정: "조향사이자 심리 치료사. 전쟁 중 향기를 매개로 한 공명 능력으로 병사들을 돌봤다는 설정이며, 차기 지역 '신 연방'의 프롤로그 격인 v3.8의 간판을 맡았다. 8월 청초(기류)·9월 경연(용융)·여우의 별자리(전도)·10월 쇄명(전도)에 이어 다섯 달 연속 서로 다른 축을 시험하는 흐름의 연장선이다.",
+          속성: "회절(Spectro) · 권총 · 파티 회복 담당 서포터 · 한정 5성",
+          전투: "공명 스킬을 쓸 때마다 「단꿈」과 「악몽」 두 상태를 오간다. 단꿈 상태에서는 공격할 때마다 버프를 쌓고 가득 차면 구름을 타고 공중에서 광역 피해를 주며, 악몽 상태에서는 적을 끌어당기면서 파티원을 회복시키는 구체를 발사한다. 회복량과 피해가 모두 최대 HP에 비례하는 HP 스케일링 설계로 알려져 있다. 합일·에코 피해 서포터로 분류되며 피해 부스트와 공격력 증가 버프를 함께 제공한다.",
+          연출: "권총과 향수병을 결합한 무기 연출, 구름 위 광역 공격, 향기가 퍼지는 형태의 회복 이펙트로 '조향사'라는 설정을 전투 문법으로 옮겼다.",
+          성능: "S급 서포터. 파티 안정성에 기여하지만 메인 딜러 편성이 필수인 체급은 아니라는 평가가 다수다. 9월 여우의 별자리(T0 메인 딜러)·10월 쇄명과 비교하면 배너 동력이 약한 포지션이다.",
+          매출: "$29.9M→$12.5M(−58.3%). 낙폭이 크지만 두 가지를 분리해 읽어야 한다 — ①10월 $29.9M 자체가 9/30 개막한 여우의 별자리의 이연분이 쇄명과 합산된 고점이었고 ②11월 신규가 서포터형 1명이었다. 8월($24.0M)·9월($18.3M)과 비교하면 11월은 그 아래이므로, 반작용만으로는 다 설명되지 않는 체급 하락이 함께 있다.",
+        },
+        eval: {
+          pos: "조향사 설정을 단꿈·악몽 상태 전환으로 번역한 콘셉트 완성도, 회절 힐러라는 비어 있던 슬롯 보강, HP 스케일링으로 성유물 진입장벽이 낮음, 신 연방 프롤로그로 차기 지역 기대감 형성",
+          neg: "서포터형이라 배너 동력이 약함, 메인 딜러 편성 필수가 아니어서 우선순위가 밀림, 11/12 개막으로 당월 반영이 3주",
+          con: "①10월 2위 달성 직후의 급락으로 '쿠로의 체급이 진짜 올라간 것이냐'는 회의론 재점화 ②v3.8 후반(12/3)이 복각 4종뿐이라 버전 후반 밀도가 낮다는 지적 ③다섯 달 연속 신규 여성 5성이라는 편성 패턴",
+        },
+        insight: "10월 리포트는 명조의 7~9월 3개월 연속 하락이 '월말 개막 반복에 따른 집계 착시'였다고 정리했다. 11월은 그 반대 방향의 검증이다 — 10월 $29.9M도 같은 이유로 부풀려진 고점이었고, 이연분이 빠지자 $12.5M으로 내려왔다. 즉 캘린더 보정은 하락을 변호할 때만이 아니라 상승을 할인할 때도 똑같이 적용해야 한다. 8·9·11월($24.0M · $18.3M · $12.5M)을 이어 보면 명조의 추세선은 완만한 하락이고, 10월의 2위는 두 버전의 매출이 한 달에 겹쳐 잡힌 결과에 가깝다. 경쟁사 체급을 판단할 때는 월간 수치가 아니라 버전 단위로 묶어 평균을 내는 편이 정확하다.",
+        wiki: "https://wutheringwaves.fandom.com/wiki/Lily",
+        image: "https://static.wikia.nocookie.net/wutheringwaves/images/3/3f/Lily_Full_Sprite.png/revision/latest?cb=20261112062107",
+      },
+    ],
+  },
+
+  /* ============ 이환 (NTE) ============ */
+  {
+    idx: "G5",
+    icon: "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/69/2e/4f/692e4fd8-0473-ccef-143a-70eb7f717d8d/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+    title: "이환 (Neverness to Everness)",
+    studio: "Hotta Studio · Perfect World",
+    version: "v1.5 「지금 거신 번호는」 1페이즈 (11/11–12/2)",
+    period: "2026.11 대상 · 모바일 기준 4개월 연속 하락",
+    revenueTrend: [
+      { month: "OCT", value: 6.5, label: "Akane Rin" },
+      { month: "NOV", value: 5.4, label: "Elyms" },
+    ],
+    metrics: [
+      { k: "신규 출시", v: "1", trend: "(여1 · Elyms) + Shinku 복각", tone: "" },
+      { k: "매출 추세", v: "▽ −16.9%", trend: "$6.5M → $5.4M (모바일 기준)", tone: "neg" },
+      { k: "메타 변화", v: "중간", trend: "1페이즈 신규 배치로 편성 패턴 교정", tone: "" },
+    ],
+    pickup: [
+      { month: "SEP (v1.3 2페이즈 → v1.4 1페이즈)", stars: 3, tags: [PK.f, PK.r], chars: "Linko (9/9) · Hotori 복각 · Blackbird (9/30) · Lacrimosa 복각", tag: "여캐 2종+복각 2종", note: "−32.7%로 출시 후 최대 낙폭. Blackbird가 9/30 출시라 당월 기여가 없었던 것이 직접 원인이다." },
+      { month: "OCT (v1.4 2페이즈)", stars: 2, tags: [PK.f], chars: "Akane Rin 신규 (10/21) · 복각 동반 없음", tag: "여캐 단독", note: "Lakshana 메인 딜러 단독 배치. 모바일 기준 −30.6%로 3개월 연속 하락했으나, 퍼블리셔 공시로는 10/28자 누적 글로벌 매출이 RMB 27억을 넘었다." },
+      { month: "NOV (v1.5 1페이즈)", stars: 3, tags: [PK.f, PK.r], chars: "Elyms 신규 (11/11) · Shinku 복각", tag: "여캐+복각", note: "11/11 v1.5 「지금 거신 번호는」 개막. 신규 한정 S급 Elyms와 Shinku 복각으로 1페이즈를 구성했고, 2페이즈(12/2)에는 Exe 신규 + Chaos 복각이 예고됐다. 7·9·10월 세 번 반복되던 '2페이즈가 1페이즈보다 강한' 편성에서 벗어나 신규를 1페이즈에 배치한 첫 사례다. 모바일 기준 $6.5M→$5.4M(−16.9%)로 낙폭은 전월(−30.6%)보다 줄었다." },
+    ],
+    characters: [
+      {
+        name: "엘림(음차)", nameKo: "Elyms",
+        tags: ["신규", "여성", "한정 S급"], role: "S",
+        fields: {
+          설정: "v1.5 「지금 거신 번호는」 1페이즈(11/11)의 신규 한정 S급 에스퍼. 같은 페이즈에 Shinku 복각이 함께 운영됐고, 2페이즈(12/2)에는 Exe 신규와 Chaos 복각이 이어진다. 출시 후 반년 동안 Incantation(Zankou)·Anima(Linko)·Psyche(Blackbird)·Lakshana(Akane Rin)로 속성별 기준점을 하나씩 세워 온 로스터 전략의 연장선에 있다.",
+          속성: "한정 S급 · 세부 속성·역할은 본 호 작성 시점에 한국어 자료로 확정하지 못함",
+          전투: "본 호 작성 시점에 확보한 한국어 공략 자료가 제한적이라 스킬 구조는 확정하지 않는다. 공식 캐릭터 쇼케이스 영상이 공개돼 있으나 수치 기반 평가가 정립되기 전이다.",
+          연출: "공식 캐릭터 쇼케이스를 통해 공개됐다.",
+          성능: "한정 S급. 세부 티어는 집계 사이트별 평가가 정립되기 전이라 본 호에서는 확정하지 않는다.",
+          매출: "모바일 기준 $6.5M→$5.4M(−16.9%)로 4개월 연속 하락이지만 낙폭은 전월(−30.6%)보다 줄었다. 다만 NTE는 중국 매출의 약 65%, 글로벌 매출의 약 75%가 PC·PlayStation에서 발생해 모바일 추정치가 체급을 3~4배 과소평가한다는 점을 함께 봐야 한다.",
+        },
+        eval: {
+          pos: "세 번 반복되던 '2페이즈가 더 강한' 편성 패턴에서 벗어나 신규를 1페이즈에 배치, 속성별 기준점을 채워 가는 일관된 로스터 전략, Shinku 복각 동반으로 선택지 확보, 낙폭 축소",
+          neg: "세부 성능 자료가 아직 부족해 뽑기 판단 근거가 약함, 모바일 기준 4개월 연속 하락, 신작 효과의 자연 감쇠 구간",
+          con: "①한정 캐릭터 복각 정책이 출시 반년이 지나도록 미공개 ②모바일 트래커 수치만 인용한 외부 기사들이 '하락세' 서사를 고착시킨다는 유저 불만 ③1·2페이즈에 신규를 연속 배치해 한 버전 안에서 두 번 과금을 요구하는 구조",
+        },
+        insight: "7월(Shinku→Iroi)·9월(Linko→Blackbird)·10월(2페이즈 Akane Rin)로 세 번 반복되던 '페이즈 강도 역전'을 v1.5에서 드디어 교정했다 — 신규를 1페이즈에 두고 2페이즈에 또 다른 신규(Exe)를 배치하는 구성이다. 낙폭이 −30.6%에서 −16.9%로 줄어든 것이 이 교정만의 효과라고 단정할 수는 없지만, 적어도 '1페이즈를 건너뛰고 2페이즈를 기다린다'는 대기 심리는 제거됐다. 편성 규칙을 바꾸는 일은 캐릭터 한 명을 더 내는 것보다 비용이 들지 않으면서 수요의 분포를 바꾼다 — 우리 프로젝트의 버전 편성에서도 가장 먼저 점검해야 할 저비용 레버다.",
+        wiki: "https://neverness-to-everness.fandom.com/wiki/Elyms",
+        image: "https://static.wikia.nocookie.net/neverness-to-everness/images/c/c5/Elyms_Portrait.png/revision/latest?cb=20261110161259",
+      },
+    ],
+  },
+
+  /* ============ 승리의 여신: 니케 ============ */
+  {
+    idx: "G6",
+    icon: "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/de/48/40/de484020-572f-fcc8-0eb3-85d5aea6f23f/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+    title: "승리의 여신: 니케 (NIKKE)",
+    studio: "Shift Up",
+    version: "4주년 시즌 계속 · 홍련: 신살 (11/5–11/26) · 스카이 (11/19–)",
+    period: "2026.11 대상 · 4주년 효과의 전면 반영 · 월간 2위",
+    revenueTrend: [
+      { month: "OCT", value: 15.8, label: "벨로타+4주년(3일)" },
+      { month: "NOV", value: 39.8, label: "홍련:신살+스카이" },
+    ],
+    metrics: [
+      { k: "신규 출시", v: "2", trend: "(여2 · 홍련: 신살, 스카이) + 4주년 잔여분", tone: "" },
+      { k: "매출 추세", v: "△ +151.9%", trend: "$15.8M → $39.8M (월간 2위)", tone: "pos" },
+      { k: "메타 변화", v: "중간", trend: "SSR 2종 2주 간격 연속 배치", tone: "" },
+    ],
+    pickup: [
+      { month: "SEP", stars: 2, tags: [PK.f], chars: "드레이크: 그레이트 빌런 · 길티: 마이티 바니 (모두 이격)", tag: "이격 2종", note: "9/10 페르소나 콜라보 종료 후 자사 IP 이격 중심의 정규 운영 구간. $12.4M으로 7월 여름 성수기의 절반 이하." },
+      { month: "OCT (할로윈 → 4주년)", stars: 5, tags: [PK.f], chars: "벨로타: 펌킨 위치 (–10/28) · 4주년 신규 SSR 3종 (10/29)", tag: "여캐 4종", note: "할로윈 이벤트로 예열한 뒤 10/29 4주년에서 신규 SSR 3종 + 코스튬 4종 + 최대 259회 모집을 풀었다. 다만 개막이 월말이라 당월 반영은 사흘(+21.0%)." },
+      { month: "NOV", stars: 5, tags: [PK.f], chars: "홍련: 신살 (11/5–11/26) · 스카이 (11/19–) · 4주년 환원 잔여분", tag: "여캐 2종", note: "10/29 개막한 4주년 환원의 전량이 11월에 계상됐고, 그 위에 홍련: 신살(11/5)과 스카이(11/19)를 2주 간격으로 얹어 수요를 끊지 않았다. 스카이는 철갑 코드 1버스트 지원형이다. $15.8M→$39.8M(+151.9%), 월간 2위 — 7월 여름 성수기($27.45M)를 크게 넘어선 서비스 상위권 기록이다." },
+    ],
+    characters: [
+      {
+        name: "Scarlet: Goddeath", nameKo: "홍련: 신살",
+        tags: ["신규", "이격", "여성", "SSR"], role: "SS",
+        fields: {
+          설정: "기존 니케 '홍련'의 이격 버전. 공식 공지는 '긴 세월 벼려 온 검으로 숙원을 베어내기 위해 전장에 합류한다'고 소개했다. 픽업 기간은 11/5 5:00 ~ 11/26 4:59로, 4주년(10/29) 직후 첫 유료 배너를 맡아 환원으로 열린 지갑을 받아내는 위치에 배치됐다.",
+          속성: "SSR · 이격(콘셉트 변경형 파생) · 니케",
+          전투: "본 호 작성 시점에 확보한 한국어 공략 자료가 제한적이라 세부 스킬 구조는 확정하지 않는다. 원본 홍련이 니케 초기부터 간판급으로 유지돼 온 인기 캐릭터라는 점에서, 주년 직후 배너의 상징성을 노린 배치로 읽힌다.",
+          연출: "'신살(神殺)'이라는 부제에 맞춘 검 모티프 의상·연출 교체가 상품성의 핵심이다. 니케의 이격은 전투 기획 상품이라기보다 같은 캐릭터의 다른 얼굴을 파는 애착 상품에 가깝다.",
+          성능: "SS급 추정. 주년 직후 간판 배너의 관례상 상위 체급으로 배치되는 것이 일반적이나, 본 호는 공략 자료 부족으로 등급을 확정하지 않는다.",
+          매출: "11/5~11/26 픽업으로 11월의 대부분을 커버했다. $15.8M→$39.8M(+151.9%)의 주된 동력은 4주년 환원의 전면 반영이지만, 홍련: 신살과 스카이가 2주 간격으로 이어지며 환원 이후의 수요를 끊지 않은 것이 월 전체를 지탱했다.",
+        },
+        eval: {
+          pos: "니케 초기부터의 간판 캐릭터를 주년 직후에 배치한 상징성, 4주년 환원 직후 첫 유료 배너로서의 타이밍, 검·신살 콘셉트의 연출 교체, 3주에 걸친 긴 픽업 기간",
+          neg: "세부 성능 자료 부족, 이격이라 신규 캐릭터 대비 신선도는 낮음, 4주년 환원분과 과금이 겹쳐 선택 압박",
+          con: "①주년 환원 직후 곧바로 유료 배너를 여는 운영 리듬에 대한 피로 ②한 달에 SSR 2종(홍련·스카이)이 2주 간격으로 이어진 과금 밀도 ③페르소나 콜라보 한정 캐릭터의 복각 정책이 석 달째 미공개",
+        },
+        insight: "10월 리포트는 '주년처럼 연 1회뿐인 최대 카드는 월 중순 이전에 배치하라'고 적었다. 11월 결과는 그 명제에 단서를 붙인다 — 니케는 10/29라는 최악의 타이밍에 주년을 열고도 11월에 +151.9%를 만들었다. 다만 그것은 주년의 관성이 아니라, 11/5와 11/19에 유료 배너를 연달아 배치해 환원으로 열린 지갑을 받아낼 창구를 계속 열어 뒀기 때문이다. 월말 주년은 '다음 달 배너 편성이 촘촘하다면' 손실이 아니라 이연이 된다. 반대로 10월 원신이 6주년 다음 달을 복각 전용으로 비워 −48.2%를 기록한 것과 정확히 짝을 이루는 대조군이다.",
+        wiki: "https://nikke-goddess-of-victory-international.fandom.com/wiki/Scarlet:_Goddeath",
+        image: "https://static.wikia.nocookie.net/nikke-goddess-of-victory-international/images/4/4a/Scarlet_Goddeath_MI.png/revision/latest?cb=20261103205715",
+      },
+      {
+        name: "Sky", nameKo: "스카이",
+        tags: ["신규", "여성", "철갑 코드", "1버스트", "지원형", "SSR"], role: "S",
+        fields: {
+          설정: "오버 더 호라이즌 부대 소속으로, 록 음악과 비행을 좋아하는 SSR 니케다. 11/19 업데이트로 출시됐고 일본 서버 공지 기준 픽업은 12/3까지다. 홍련: 신살(11/5~11/26)과 2주 간격으로 이어지며 4주년 시즌의 후반부를 맡았다.",
+          속성: "철갑 코드 · 1버스트 · 지원형 · SSR",
+          전투: "철갑 코드의 1버스트 지원형이다. 7월 신데렐라: 크리스탈 웨이브와 마르차나: 마린 스터디가 둘 다 철갑 코드·버스트 III 화력형이라 수요가 상위 1명에 집중됐던 것과 달리, 이번에는 같은 코드라도 버스트 단계와 역할(지원)이 달라 홍련: 신살과 직접 경쟁하지 않는 편성이다.",
+          연출: "비행·록 음악 콘셉트를 의상과 연출에 반영했다.",
+          성능: "S급 추정. 1버스트 지원형은 파티 구성의 기반을 담당하는 슬롯이라 장기 활용도가 높은 편이지만, 본 호는 공략 자료 부족으로 등급을 확정하지 않는다.",
+          매출: "11/19 출시로 11월 반영은 약 열흘이다. 4주년 환원 + 홍련: 신살로 이어진 수요를 월 후반까지 연장하는 역할을 했고, 실질 매출의 일부는 12월로 이연된다.",
+        },
+        eval: {
+          pos: "홍련: 신살과 버스트 단계·역할을 어긋나게 배치해 두 배너가 서로를 잡아먹지 않음, 1버스트 지원형이라 장기 활용도가 높음, 4주년 시즌 후반 수요를 연장",
+          neg: "11/19 출시로 당월 반영이 열흘, 지원형이라 단독 화제성은 낮음, 세부 성능 자료 부족",
+          con: "①한 달에 SSR 2종 연속 배치에 따른 과금 밀도 ②4주년 환원 직후 두 번째 유료 배너라는 점 ③한국 서버 픽업 종료일을 공식 공지로 확인하지 못함(일본 서버 기준 12/3)",
+        },
+        insight: "7월 리포트가 Don't로 제시한 '같은 코드·버스트·역할 딜러를 1주 간격으로 붙이지 마라'를 니케가 넉 달 만에 교정했다. 홍련: 신살과 스카이는 같은 시즌에 2주 간격으로 배치됐지만 버스트 단계와 역할(화력 vs 1버스트 지원)이 달라, 7월 신데렐라·마르차나처럼 후속 배너가 잉여화되지 않았다. 연속 배너를 설계할 때 간격을 벌리는 것보다 역할 축을 어긋나게 하는 편이 효과적이며, 비용도 들지 않는다 — 9월 명조가 속성·무기·성별을 어긋나게 편성한 것과 같은 원리다.",
+        wiki: "https://nikke-goddess-of-victory-international.fandom.com/wiki/Sky",
+        image: "https://static.wikia.nocookie.net/nikke-goddess-of-victory-international/images/d/d8/Sky_MI.png/revision/latest?cb=20261119153243",
+      },
+    ],
+  },
+
+  /* ============ 명일방주: 엔드필드 ============ */
+  {
+    idx: "G7",
+    icon: "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/cb/f4/3c/cbf43c8d-a911-f698-e68b-3f8c26719f02/AppIcon-0-0-1x_U007emarketing-0-8-0-85-220.png/512x512bb.jpg",
+    title: "명일방주: 엔드필드 (Arknights: Endfield)",
+    studio: "Hypergryph",
+    version: "v1.6 「단청도」 후반 (11/5–)",
+    period: "2026.11 대상 · 두 번째 남성 6성",
+    revenueTrend: [
+      { month: "OCT", value: 10.2, label: "사(단청도)" },
+      { month: "NOV", value: 9.4, label: "명하" },
+    ],
+    metrics: [
+      { k: "신규 출시", v: "1", trend: "(남1 · 명하)", tone: "" },
+      { k: "매출 추세", v: "▽ −7.8%", trend: "$10.2M → $9.4M (7종 중 최저 낙폭)", tone: "" },
+      { k: "메타 변화", v: "중간", trend: "전기 가드 + 홍산과학원 진영 심화", tone: "" },
+    ],
+    pickup: [
+      { month: "SEP (v1.5)", stars: 3, tags: [PK.f, PK.r], chars: "티프로스 (9/2) · 5성 배포 푸치나 · 이본 복각", tag: "여캐+복각", note: "9/2 월초 개막으로 당월 반영이 온전해 +26%의 회복을 기록했다." },
+      { month: "OCT (v1.6 전반)", stars: 3, tags: [PK.f, PK.r], chars: "사 신규 (10/15) · 탕탕 복각 (10/29)", tag: "여캐+복각", note: "10/15 v1.6 「단청도」 개막. 홍산과학원 소속 냉기 서포터 사와 PC판 출시, 신규 콘텐츠 '파괴된 프로토콜'이 함께 투입됐다." },
+      { month: "NOV (v1.6 후반)", stars: 3, tags: [PK.m], chars: "명하 신규 (11/5)", tag: "남캐 신규", note: "11/5 v1.6 후반에 홍산과학원 소속 전기 가드 6성 명하(본명 예명하·룽족)를 배치했다. 6월 첫 남성 6성 이후 두 번째 남성 6성이며, 전반의 사와 같은 진영으로 묶여 「단청도」 버전의 서사를 완결한다. $10.2M→$9.4M(−7.8%)으로 본 호 7개 타이틀 중 낙폭이 가장 작았다 — 월초 개막과 꾸준한 축 로테이션이 변동성을 줄인 결과다." },
+    ],
+    characters: [
+      {
+        name: "Argent Flow", nameKo: "명하",
+        tags: ["신규", "남성", "전기(Electric)", "가드", "한손검", "6성"], role: "S",
+        fields: {
+          설정: "홍산과학원(HAS) 소속 6성 오퍼레이터. 본명은 예명하(Ye Minghe)이며 룽족이고 광석병은 음성이다. 테마곡은 「별빛 흐름은 계속된다」. 전반의 사(냉기 서포터)와 같은 진영으로 묶여 v1.6 「단청도」의 서사를 완결하는 배치이며, 6월 첫 남성 6성 이후 두 번째 남성 6성이다.",
+          속성: "전기(Electric) · 가드(Guard) · 한손검 · 감전(Electrify) 태그 · 6성",
+          전투: "전기 속성 가드로 전면에서 버티며 감전을 누적시키는 역할이다. 7월 결(이중 스탠스)·8월 리노(전기 서포터)·9월 티프로스(자연 스트라이커)·10월 사(냉기 서포터)에 이어 다섯 버전 연속으로 로스터의 빈 속성·직군 조합을 하나씩 메우는 흐름의 연장선에 있다. 8월 리노와 같은 전기 축이지만 서포터와 가드로 직군이 달라 역할이 겹치지 않는다.",
+          연출: "한손검과 전류를 결합한 동작선에, 「단청도」 버전의 수묵·산수화 콘셉트를 남성 캐릭터의 결로 재해석한 연출을 사용한다.",
+          성능: "S급. 전기 가드 슬롯의 첫 6성으로 희소성이 있으며, 전반의 사와 묶어 홍산과학원 진영 파티를 구성하는 것이 주요 운용이다.",
+          매출: "$10.2M→$9.4M(−7.8%). 본 호 7개 타이틀 중 가장 작은 낙폭으로, 11월에 매출이 오른 세 타이틀(스타레일·니케·원신)을 제외하면 사실상 가장 안정적이었다. 11/5 월초 개막이라 당월 반영이 온전했던 것과, 매 버전 서로 다른 축을 메워 특정 메타에 매출이 쏠리지 않는 구조가 변동성을 낮췄다.",
+        },
+        eval: {
+          pos: "전기 가드 슬롯의 첫 6성, 두 번째 남성 6성으로 로스터 성별 균형 보강, 전반 사와 같은 진영으로 묶인 서사·파티 완결성, 11/5 월초 개막으로 당월 반영 온전, 7종 중 가장 낮은 변동성",
+          neg: "8월 리노와 같은 전기 축이라 신선도가 낮다는 지적, 가드 직군의 배너 동력 한계, 절대 매출 규모 자체는 여전히 작음",
+          con: "①v1.6 전반(사) → 후반(명하)으로 3주 간격 연속 과금 요구 ②7월 결의 리스펙 부재 문제가 다섯 버전째 미해결 ③남성 6성이 반년에 두 명뿐이라는 성별 구성 불만",
+        },
+        insight: "엔드필드는 11월에 −7.8%로 7개 타이틀 중 가장 적게 움직였다. 같은 달 스타레일이 +293%, 젠레스가 −49%를 기록한 것과 비교하면 눈에 띄는 안정성이다. 원인은 단순하다 — 매 버전 서로 다른 속성·직군 조합을 하나씩 메우는 로테이션을 다섯 버전째 유지하고 있어, 특정 메타나 특정 캐릭터에 매출이 쏠리지 않는다. 변동성이 낮다는 것은 폭발력이 없다는 뜻이기도 하지만, 신생 타이틀이 1년차를 넘기는 구간에서는 예측 가능한 매출이 투자·인력 계획에 더 유리하다. 우리 프로젝트의 초기 로드맵에서도 '최대 피크'와 '최소 변동성' 중 무엇을 우선할지를 분기 단위로 명시해 두는 편이 좋다.",
+        wiki: "https://endfield.wiki.gg/wiki/Argent_Flow",
+        image: "https://endfield.wiki.gg/images/thumb/Argent_Flow_Splash_Art.png/1200px-Argent_Flow_Splash_Art.png?4e927f",
+      },
+    ],
+  },
+];
+
+const INSIGHTS = [
+  {
+    title: "환원과 과금 대상을 같은 패치에 묶어라 — 스타레일 +293%, 서비스 이래 최고",
+    body: "10월 리포트는 '대규모 환원의 다음 달에 살 것을 주지 않으면 환원 비용만 지출된다'고 지적했다. 스타레일 v4.7은 그보다 한 수 앞을 갔다 — 로그인만 하면 한정 5성 3종(아케론·단항·음월·경원) 중 1명을 무료로 주는데, 같은 패치에서 신설된 기존 캐릭터 육성 시스템 「기연 성혼」의 첫 대상이 정확히 그 세 캐릭터다. 환원을 수령하는 행위 자체가 과금 동선의 출발점이 되는 구조이며, 여기에 에이언즈 최초 플레이어블(아하)과 최대 8,700 성옥 코스튬 가챠, 복각 6종이 얹혔다. 결과는 $14.5M→$57.05M(+293.4%), 13위에서 1위로. 대형 환원을 설계할 때 '무엇을 주느냐'보다 '그것을 받은 유저가 다음에 무엇을 사야 하는가'를 같은 패치 안에서 정의해 두어야 한다.",
+    sources: "스타레일 v4.7 구성 / 10월 vs 11월 매출 / 국내 구글플레이 순위 보도",
+  },
+  {
+    title: "기존 캐릭터 재육성 시스템은 신규 캐릭터보다 깊은 매출 풀이다 — 다만 리텐션과 맞바꾼다",
+    body: "「기연 성혼」은 신규 캐릭터가 아니라 이미 보유한 캐릭터에 새 성장 단계를 더하는 시스템이다. 신규 캐릭터는 '뽑을 것인가'라는 1회 결정을 요구하지만, 재육성 시스템은 보유 로스터 전체에 대해 반복적으로 투자 결정을 요구하므로 매출 풀이 훨씬 깊다. 3년차에 접어들어 유저당 보유 캐릭터가 두껍게 쌓인 스타레일에서 특히 레버리지가 크다. 반대편에는 같은 달 젠레스가 있다 — 2주년 이후 넉 달째 S급 1명을 파는 것 외의 장기 목표를 내놓지 못했고, $9.7M → 35.9 → 25.3 → 11.5 → 16.0 → 7.4로 주년 이전보다 낮은 수준까지 내려갔다. 다만 재육성 시스템은 '완성'의 기준선을 올리므로 로스터가 넓은 유저일수록 부담이 커진다. 단월 매출과 장기 리텐션을 맞바꾸는 선택이라는 점을 함께 계상해야 한다.",
+    sources: "스타레일 기연 성혼 / 젠레스 6개월 추이 / 10·11월 매출 대비",
+  },
+  {
+    title: "병목을 푸는 일 자체가 다음 분기의 상품이 된다 — 원신이 넉 달 만에 회수한 '발동자 독점'",
+    body: "7월 리포트는 신규 반응 「별 초전도」의 발동자가 산드로네 1명뿐인 것을 두고 '신규 규칙이 곧 신규 병목이자 강매'라고 Don't에 올렸다. 11/4 v7.2의 미탸는 기존 초전도를 「별 초전도」로 전환하는 두 번째 발동자로, 그 병목을 정확히 겨냥한다. 주목할 점은 교정의 방식이다 — 산드로네를 하향하거나 반응 규칙을 손보는 대신, 발동 경로를 가진 새 캐릭터를 팔았다. 결과는 $27.5M→$37.98M(+38.1%). 접근 경로가 좁은 메커니즘을 냈다면 그 병목을 푸는 후속 캐릭터는 사과가 아니라 매출 카드로 설계할 수 있다는 뜻이다. 다만 간격이 넉 달이나 벌어지면 그사이 쌓인 불신은 매출과 별개로 남는다 — 7월 당시의 강매 논쟁은 11월 매출이 올랐다고 해서 소급해 지워지지 않는다.",
+    sources: "원신 v6.7 vs v7.2 / 7월 리포트 Don't / 10·11월 매출",
+  },
+  {
+    title: "월말 주년은 손실이 아니라 이연이다 — 단, 다음 달 배너가 촘촘할 때만",
+    body: "10월 리포트는 '주년처럼 연 1회뿐인 최대 카드는 월 중순 이전에 배치하라'고 적으며, 10/29 개막한 니케 4주년의 '실질 반등 폭은 11월에 확인해야 한다'고 유보했다. 결과는 $15.8M→$39.8M(+151.9%), 월간 2위이자 7월 여름 성수기($27.45M)를 크게 넘어선 기록이다. 다만 이것은 주년의 관성이 아니다 — 니케는 11/5 홍련: 신살, 11/19 스카이를 2주 간격으로 배치해 환원으로 열린 지갑을 받아낼 창구를 월 내내 열어 뒀다. 정반대 사례가 같은 분기에 있다. 원신은 9/23 6주년으로 +30.8%를 만든 뒤 10월을 복각 전용 페이즈로 비워 −48.2%와 순위 역전을 자초했다. 주년의 성패는 개막일이 아니라 '환원 직후 30일 동안 살 것이 계속 있는가'로 갈린다.",
+    sources: "니케 10·11월 편성 / 원신 9·10월 대비 / 10월 리포트 유보 검증",
+  },
+  {
+    title: "캘린더 보정은 하락을 변호할 때만이 아니라 상승을 할인할 때도 적용해야 한다 — 명조 −58.3%",
+    body: "10월 리포트는 명조의 7~9월 3개월 연속 하락이 월말 개막 반복에 따른 '집계 착시'였고 10월 +53.0%·전체 2위가 그 진짜 체급이라고 정리했다. 11월은 그 반대 방향의 검증이다 — 10월 $29.85M 역시 9/30 개막한 여우의 별자리의 이연분이 쇄명과 합산된 고점이었고, 이연분이 빠지자 $12.45M(−58.3%)으로 내려왔다. 8·9·11월($24.0M · $18.3M · $12.5M)을 이어 보면 추세선은 완만한 하락이고, 10월의 2위는 두 버전의 매출이 한 달에 겹쳐 잡힌 결과에 가깝다. 본 리포트가 10월에 내린 '쿠로의 평상 체급은 $28M 구간'이라는 판단은 과했으며, 이번 호에서 하향 조정한다. 경쟁사 체급을 판단할 때는 월간 수치가 아니라 버전 단위로 묶어 평균을 내는 편이 정확하다.",
+    sources: "명조 8~11월 추이 / 10월 리포트 판단 재검토 / v3.8 편성",
+  },
+];
+
+/* ============ 메커니즘·기믹 비교 매트릭스 (11월 기준) ============ */
+const MATRIX_COLS = [
+  "신캐 출시 주기",
+  "11월 신규 수",
+  "신규 메커니즘 도입",
+  "무료 배포·환원 규모",
+  "주년·콜라보 이벤트",
+];
+const MATRIX_ROWS = [
+  { game: "원신",               cells: ["약 6주 (베스나 → 미탸)",          { dot: "full", t: "남1 (미탸) + 4성 발레리" },        { dot: "half", t: "「별 초전도」 두 번째 발동자 추가" },   { dot: "none", t: "없음 (6주년 종료)" },                   { dot: "none", t: "없음 (v7.2 정기)" }] },
+  { game: "붕괴: 스타레일",     cells: ["약 6주 (펄 → 아하)",             { dot: "full", t: "여1 (에이언즈☆아하)" },           { dot: "full", t: "기존 캐릭터 육성 「기연 성혼」 신설" }, { dot: "full", t: "한정 5성 3종 중 1택 + 기연 성혼 1개" }, { dot: "none", t: "없음 (v4.7 정기)" }] },
+  { game: "젠레스 존 제로",     cells: ["약 3주 (피닉스 → 세베리안)",      { dot: "half", t: "여1 (세베리안 로웰)" },           { dot: "none", t: "없음 (바람 강공 보강)" },               { dot: "none", t: "없음" },                                { dot: "none", t: "없음 (v3.3 정기)" }] },
+  { game: "명조: 워더링 웨이브", cells: ["약 3주 (쇄명 → 릴리)",           { dot: "half", t: "여1 (릴리)" },                    { dot: "half", t: "단꿈·악몽 상태 전환 힐러" },            { dot: "none", t: "없음" },                                { dot: "half", t: "신 연방 프롤로그 · 연말 이벤트 예고" }] },
+  { game: "이환 (NTE)",          cells: ["약 3주 (Akane Rin → Elyms)",      { dot: "half", t: "여1 (Elyms)" },                   { dot: "none", t: "없음 (1페이즈 신규 배치로 전환)" },     { dot: "half", t: "무료 Chiz 상시 유지" },                 { dot: "none", t: "없음 (v1.5 정기)" }] },
+  { game: "승리의 여신 니케",   cells: ["약 2주 (홍련 → 스카이)",         { dot: "full", t: "여2 (홍련: 신살, 스카이)" },      { dot: "none", t: "없음 (이격·정규 SSR)" },                { dot: "full", t: "4주년 환원 전면 반영 (최대 259회)" },   { dot: "full", t: "서비스 4주년 시즌" }] },
+  { game: "명일방주: 엔드필드", cells: ["약 3주 (사 → 명하)",             { dot: "half", t: "남1 (명하)" },                    { dot: "half", t: "전기 가드 + 홍산과학원 진영 심화" },    { dot: "none", t: "없음" },                                { dot: "half", t: "「단청도」 후반 · PC판 안착" }] },
+];
+
+/* ============ Do / Don't 체크리스트 (11월 데이터 기반 재추출) ============ */
+const DO_LIST = [
+  { t: "환원과 과금 대상을 같은 패치 안에 묶어라 — 스타레일이 무료로 준 한정 5성 3종을 그대로 신규 육성 시스템 「기연 성혼」의 첫 대상으로 삼아 +293.4%, 서비스 이래 최고 매출을 만들었다.", emph: "환원=과금 동선 시작점" },
+  { t: "로스터가 두꺼워진 장수 타이틀에는 신규 캐릭터보다 '기존 캐릭터 재육성 시스템'을 검토하라 — 보유 캐릭터 전체에 반복 투자 결정을 요구하므로 매출 풀이 훨씬 깊다.", emph: "재육성 시스템" },
+  { t: "접근 경로가 좁은 메커니즘의 병목을 푸는 후속 캐릭터는 사과가 아니라 매출 카드로 설계하라 — 원신 미탸가 「별 초전도」 두 번째 발동자로 +38.1%.", emph: "병목 해소=상품" },
+  { t: "주년을 월말에 열었다면 다음 달 배너를 촘촘하게 깔아라 — 니케가 11/5·11/19에 SSR을 연달아 배치해 4주년 환원분을 +151.9%로 회수했다.", emph: "환원 직후 30일" },
+  { t: "연속 배너는 간격을 벌리기보다 역할 축을 어긋나게 하라 — 니케 홍련: 신살(화력)과 스카이(철갑 1버스트 지원형)는 2주 간격인데도 수요가 분산되지 않았다.", emph: "역할 축 분리" },
+  { t: "매출 판단은 월간이 아니라 버전 단위로 묶어 평균하라 — 명조의 10월 2위($29.9M)는 두 버전이 한 달에 겹쳐 잡힌 고점이었고, 11월 −58.3%가 그 되돌림이다.", emph: "버전 단위 평균" },
+];
+const DONT_LIST = [
+  { t: "주년으로 끌어올린 체급을 유지할 장기 목표 없이 S급 1명씩만 팔지 마라 — 젠레스가 2주년 이후 넉 달째 그렇게 운영해 $7.4M, 주년 직전($9.7M)보다 낮은 수준으로 내려갔다.", emph: "장기 목표 부재" },
+  { t: "신규 메커니즘의 발동 경로를 넉 달씩 1명으로 묶어 두지 마라 — 원신이 미탸로 병목을 풀어 +38.1%를 만들었지만, 7월에 쌓인 강매 논쟁은 매출과 별개로 남았다.", emph: "병목 장기 방치" },
+  { t: "버전 경계를 월 경계와 어긋나게 반복 배치하지 마라 — 젠레스 v3.3(10/21–12/1)은 신규 2명이 모두 월 중순에 걸려 10·11월 지표가 둘 다 깎였다.", emph: "버전·월 경계 충돌" },
+  { t: "고점 직후의 체급을 새 기준선으로 읽지 마라 — 본 리포트가 10월에 내린 '쿠로의 평상 체급은 $28M'이라는 판단은 이연분이 겹친 고점에 근거한 것이었고, 이번 호에서 하향 조정한다.", emph: "고점=기준선 착시" },
+  { t: "버전 후반을 복각만으로 채우지 마라 — 명조 v3.8 후반(12/3)과 원신 v7.2 후반(11/24)이 모두 복각 위주라, 11월의 상승·하락이 다음 달에 그대로 되돌아올 위험이 있다.", emph: "후반 복각 일변도" },
+  { t: "재육성 시스템을 도입하면서 '완성'의 기준선만 올리지 마라 — 기연 성혼은 단월 매출을 만들었지만 로스터가 넓은 유저일수록 부담이 커져 장기 리텐션과 맞바꾸는 선택이 된다.", emph: "완성 기준선 인플레" },
+];
+
+/* ============ Watchlist (12월, 실제 예정) ============ */
+const WATCHLIST = [
+  { name: "Exe", game: "이환 (NTE)", gameIdx: "G5", why: "v1.5 2페이즈 12/2 — 신규 한정 S급 Exe + Chaos 복각. 11월에 신규를 1페이즈로 옮겨 '페이즈 강도 역전' 패턴을 처음 끊었는데, 2페이즈에 또 다른 신규를 배치하는 이번 구성이 한 버전 두 번 과금으로 읽힐지 선택지 확대로 읽힐지가 갈린다. 모바일 기준 4개월 연속 하락을 멈출 수 있는지도 함께 확인.", when: "12/2" },
+  { name: "양양·현령 · 수수 · 히유키 복각", game: "명조: 워더링 웨이브", gameIdx: "G4", why: "v3.8 후반 12/3 — 신규 없이 복각 4종으로만 구성된 페이즈다. 11월 −58.3%로 내려온 직후 복각만으로 버티는 구간이라, 10월 원신이 6주년 다음 달을 복각 전용으로 비워 −48.2%를 맞은 패턴이 반복될지가 관전 포인트. 연말 특별 이벤트도 예고돼 있다.", when: "12/3" },
+  { name: "자백 · 린네아 복각 + 나타 묶음 기원", game: "원신", gameIdx: "G1", why: "v7.2 후반 11/24–12/15 — 신규 없이 복각과 나타 캐릭터 묶음 기원으로 구성된다. 미탸로 +38.1%를 회복한 직후라, 후반을 복각으로 채우는 10월형 편성이 두 달 만에 재현되는 셈이다. 12/16 v7.3에는 아나스타샤·다니카가 예고돼 있어 12월 지표는 두 버전에 걸친다.", when: "11/24~" },
+  { name: "v3.4 신규 (미정)", game: "젠레스 존 제로", gameIdx: "G3", why: "v3.3이 12/1 종료되고 12/2 v3.4 개막이 유력하다. 11월 $7.4M은 2주년 직전인 6월($9.7M)보다도 낮은 수준으로, 2주년 이후 다섯 달째 하락이다. 7월 도입한 신규 속성 「루멘」의 확장 로드맵이 여전히 정지 상태인지, 장기 육성 목표가 나오는지가 반등의 관건.", when: "12/2 예상" },
+  { name: "델타: 닌자 시프 「언더커버 산타」", game: "승리의 여신: 니케", gameIdx: "G6", why: "12월 한정 코스튬이 예고됐다. 11월 $39.8M·월간 2위로 4주년 환원분을 모두 회수한 직후라, 환원 없이 시즌 코스튬만으로 어느 수준을 유지하는지가 니케의 '평상 체급'을 확정한다. 7월 여름 성수기($27.45M) 이상을 지키는지가 기준선.", when: "12월 중" },
+];
+
+/* =========================================================
+   COMPONENTS
+   ========================================================= */
+const { useState, useEffect } = React;
+
+function Header() {
+  return (
+    <header className="rpt-header">
+      <div>
+        <a href="./" className="back-link"><span className="arrow">←</span> 월간 트렌드 보고서</a>
+        <div className="eyebrow">INTERNAL · 경쟁 분석 · {REPORT_META.issue}</div>
+        <div className="title-row">
+          <div className="month-badge">{REPORT_META.month}</div>
+          <h1>경쟁작 캐릭터 트렌드 <span className="muted">월간 보고서</span></h1>
+        </div>
+      </div>
+      <div className="meta-row">
+        <div><div className="k">ISSUED</div><div className="v mono">{REPORT_META.issued}</div></div>
+        <div><div className="k">GAMES</div><div className="v mono"><span className="hl">{REPORT_META.gamesAnalyzed}</span> / 7</div></div>
+        <div><div className="k">CHARS</div><div className="v mono"><span className="hl">{REPORT_META.charactersAnalyzed}</span></div></div>
+      </div>
+    </header>
+  );
+}
+
+function TOC() {
+  const items = [
+    { n: "01", t: "공통 트렌드",       h: "#s2" },
+    { n: "02", t: "매트릭스",          h: "#s3" },
+    { n: "03", t: "Do / Don't",      h: "#s4" },
+    { n: "04", t: "게임별 카탈로그",   h: "#s1" },
+    { n: "05", t: "다음 달 주목",     h: "#s5" },
+  ];
+  return (
+    <nav className="toc">
+      {items.map(i => (
+        <a key={i.h} href={i.h}><span className="n">{i.n}</span>{i.t}</a>
+      ))}
+    </nav>
+  );
+}
+
+function Summary() {
+  return (
+    <div className="summary">
+      <div className="label">이달의 3대 기획 트렌드 · TOP TRENDS</div>
+      <ol>
+        {TOP_TRENDS.map((t, i) => (
+          <li key={i}>
+            <div className="num">{String(i + 1).padStart(2, "0")}</div>
+            <div className="txt">
+              <strong>{t.title}</strong>
+              <span>{t.detail}</span>
+            </div>
+          </li>
+        ))}
+      </ol>
+    </div>
+  );
+}
+
+function LegendBar() {
+  return (
+    <div className="legend-bar">
+      <span className="lbl">Pickup Palette</span>
+      {PICKUP_LEGEND.map(l => (
+        <span className="item" key={l.key}>
+          <span className="sw" style={{ background: l.color, opacity: l.key === "u" ? 0.5 : 1 }} />
+          {l.label}
+        </span>
+      ))}
+      <span style={{ marginLeft: "auto", color: "var(--fg-4)" }}>별점 = 3개월 중 상대 매출 강도 (5 = 해당 게임 최고월)</span>
+    </div>
+  );
+}
+
+function SectionHead({ sigil, title, hint, id }) {
+  return (
+    <div className="section-head" id={id}>
+      <span className="sigil">{sigil}</span>
+      <h2>{title}</h2>
+      {hint && <span className="hint">{hint}</span>}
+    </div>
+  );
+}
+
+function PickupCell({ cell }) {
+  const stars = Array.from({ length: 5 }).map((_, i) => (
+    <span key={i} className={i < cell.stars ? "" : "off"}>★</span>
+  ));
+  return (
+    <div className={"pickup-cell" + (cell.unknown ? " unknown" : "")}>
+      <div className="month">
+        <span>{cell.month}</span>
+        <span className="stars">{stars}</span>
+      </div>
+      <div className="swatch-row">
+        {cell.tags.map((c, i) => <span className="swatch" key={i} style={{ background: c }} />)}
+        <span className="mono" style={{ fontSize: 10, color: "var(--fg-4)", marginLeft: 2 }}>{cell.tag}</span>
+      </div>
+      <div className="char-names">{cell.chars}</div>
+      <div className="note">{cell.note}</div>
+    </div>
+  );
+}
+
+function CharacterAccordion({ char, defaultOpen = true }) {
+  const [open, setOpen] = useState(defaultOpen);
+  const fieldList = [
+    ["설정·배경",      "설정"],
+    ["속성·역할",      "속성"],
+    ["전투 스타일·메커니즘", "전투"],
+    ["동작·연출",      "연출"],
+    ["성능 평가",      "성능"],
+    ["매출 기여",      "매출"],
+  ];
+  const f = char.fields || {};
+  const e = char.eval || {};
+  return (
+    <div className={"char-accordion" + (open ? " open" : "")}>
+      <div className="char-head" onClick={() => setOpen(!open)}>
+        <div className="chev" />
+        <div className="c-name">
+          {char.nameKo}
+          <span className="c-alt">/ {char.name}</span>
+        </div>
+        <div className="c-tags">
+          {char.tags.map((t, i) => <span className="tag" key={i}>{t}</span>)}
+        </div>
+        <span className={"role-badge " + char.role}>{char.role}</span>
+      </div>
+      {open && (
+        <div className="char-body">
+          {char.image ? (
+            <img
+              className="char-splash"
+              src={char.image}
+              alt={char.name + " splash art"}
+              loading="lazy"
+              onError={(e) => {
+                const fallback = document.createElement('div');
+                fallback.className = 'char-splash-fallback';
+                fallback.textContent = '— 이미지 로드 실패 —';
+                e.target.replaceWith(fallback);
+              }}
+            />
+          ) : (
+            <div className="char-splash-fallback">— Fandom Wiki 스플래시 아트 URL 미등록 —</div>
+          )}
+          {fieldList.map(([label, key]) => (
+            <div className="field" key={key}>
+              <div className="f-label">{label}</div>
+              <div className={"f-val" + (char.placeholder ? " placeholder" : "")}>
+                {char.placeholder ? "— 수집 필요 —" : f[key]}
+              </div>
+            </div>
+          ))}
+          <div className="user-eval">
+            <div className="eval-col pos">
+              <div className="e-label">긍정 POSITIVE</div>
+              <div className={"e-val" + (char.placeholder ? " placeholder" : "")}>
+                {char.placeholder ? "— 수집 필요 —" : e.pos}
+              </div>
+            </div>
+            <div className="eval-col neg">
+              <div className="e-label">부정 NEGATIVE</div>
+              <div className={"e-val" + (char.placeholder ? " placeholder" : "")}>
+                {char.placeholder ? "— 수집 필요 —" : e.neg}
+              </div>
+            </div>
+            <div className="eval-col con">
+              <div className="e-label">논란 CONTROVERSY</div>
+              <div className={"e-val" + (char.placeholder ? " placeholder" : "")}>
+                {char.placeholder ? "— 수집 필요 —" : e.con}
+              </div>
+            </div>
+          </div>
+          <div className="insight-box">
+            <div className="i-label">기획자 시사점 · DESIGN IMPLICATION</div>
+            <div className={"i-val" + (char.placeholder ? " placeholder" : "")}>
+              {char.placeholder ? "— 수집 필요 —" : char.insight}
+            </div>
+          </div>
+          <a className="wiki-btn" href={char.wiki} target="_blank" rel="noopener">
+            <span className="glyph">📖</span> Fandom Wiki · {char.name}
+          </a>
+        </div>
+      )}
+    </div>
+  );
+}
+
+function RevenueChart({ data }) {
+  const W = 440, H = 200;
+  const pad = { t: 26, r: 30, b: 38, l: 44 };
+  const values = data.map(d => d.value);
+  const vMax = Math.max(...values);
+  const vMin = Math.min(...values);
+  const pad5 = Math.max(1, (vMax - vMin) * 0.15);
+  const yMax = Math.ceil((vMax + pad5) / 5) * 5;
+  const yMin = Math.max(0, Math.floor((vMin - pad5) / 5) * 5);
+  const range = yMax - yMin || 1;
+
+  const plotW = W - pad.l - pad.r;
+  const plotH = H - pad.t - pad.b;
+  const xs = data.map((_, i) => pad.l + (i * plotW / (data.length - 1)));
+  const ys = data.map(d => pad.t + plotH - ((d.value - yMin) / range) * plotH);
+
+  const first = data[0].value, last = data[data.length - 1].value;
+  const pct = first > 0 ? ((last - first) / first) * 100 : 0;
+  const trend = pct > 3 ? "pos" : pct < -3 ? "neg" : "flat";
+  const lineColor = trend === "pos" ? "#5E8A4A" : trend === "neg" ? "#B54545" : "#4A6FA5";
+
+  const pathD = xs.map((x, i) => `${i === 0 ? "M" : "L"} ${x.toFixed(1)} ${ys[i].toFixed(1)}`).join(" ");
+  const areaD = pathD + ` L ${xs[xs.length - 1]} ${pad.t + plotH} L ${xs[0]} ${pad.t + plotH} Z`;
+
+  const yTicks = 4;
+  const yGrid = Array.from({ length: yTicks + 1 }).map((_, i) => {
+    const v = yMin + (i * range / yTicks);
+    const y = pad.t + plotH - (i * plotH / yTicks);
+    return { v, y };
+  });
+
+  return (
+    <svg viewBox={`0 0 ${W} ${H}`} role="img" aria-label="월간 매출 추이">
+      {/* Y grid */}
+      {yGrid.map((g, i) => (
+        <g key={i}>
+          <line x1={pad.l} x2={W - pad.r} y1={g.y} y2={g.y} stroke="#E2D6BA" strokeWidth="1" strokeDasharray={i === 0 ? "0" : "2 3"} />
+          <text x={pad.l - 8} y={g.y + 3} textAnchor="end" fontSize="11" fill="#8C7F66" fontFamily="Inter">${g.v.toFixed(0)}M</text>
+        </g>
+      ))}
+      {/* X labels */}
+      {data.map((d, i) => (
+        <g key={i}>
+          <text x={xs[i]} y={H - pad.b + 14} textAnchor="middle" fontSize="11.5" fill="#8C7F66" letterSpacing="0.05em">{d.month}</text>
+          <text x={xs[i]} y={H - pad.b + 26} textAnchor="middle" fontSize="10.5" fill="#B0A386">{d.label}</text>
+        </g>
+      ))}
+      {/* Area fill */}
+      <path d={areaD} fill={lineColor} opacity="0.08" />
+      {/* Line */}
+      <path d={pathD} fill="none" stroke={lineColor} strokeWidth="2" strokeLinejoin="round" strokeLinecap="round" />
+      {/* Points + value labels */}
+      {xs.map((x, i) => (
+        <g key={i}>
+          <circle cx={x} cy={ys[i]} r="4.5" fill="#FFFBF1" stroke={lineColor} strokeWidth="2" />
+          <text x={x} y={ys[i] - 10} textAnchor="middle" fontSize="12" fontWeight="600" fill="#1A140D" fontFamily="Inter">${data[i].value.toFixed(1)}M</text>
+        </g>
+      ))}
+      {/* Trend indicator top-right */}
+      <text x={W - pad.r} y={pad.t - 10} textAnchor="end" fontSize="11.5" fill={lineColor} fontFamily="Inter" fontWeight="600">
+        {trend === "pos" ? "▲" : trend === "neg" ? "▼" : "●"} {pct > 0 ? "+" : ""}{pct.toFixed(1)}% (3개월)
+      </text>
+    </svg>
+  );
+}
+
+function GameCard({ game }) {
+  return (
+    <article className="game-card">
+      <header className="gc-header">
+        {game.icon
+          ? <img className="gc-icon" src={game.icon} alt={game.title + " icon"} loading="lazy" />
+          : <div className="gc-idx mono">{game.idx}</div>}
+        <div>
+          <span className="gc-title">{game.title}</span>
+          <span className="gc-studio">/ {game.studio}</span>
+        </div>
+        <div className="gc-version">
+          <span className="ver">{game.version}</span>　·　{game.period}
+        </div>
+      </header>
+      <div className="trend-section">
+        <div className="trend-chart-wrap">
+          <div className="trend-chart-label">월간 매출 추이 · MAY→JUL 2026</div>
+          {game.revenueTrend ? (
+            <RevenueChart data={game.revenueTrend} />
+          ) : (
+            <div style={{ display: "flex", alignItems: "center", justifyContent: "center", minHeight: 120, padding: "18px 14px", border: "1px dashed var(--line-strong)", borderRadius: 6, color: "var(--fg-4)", fontSize: 11.5, lineHeight: 1.6, textAlign: "center" }}>
+              3개월 동일 기준 시계열 <strong>자료 미확보</strong><br/>
+              (Sensor Tower 계열 트래커가 이 타이틀의 동일 기준 월간 값을 공개하지 않음)<br/>
+              11월 수치는 우측 지표·본문 참조
+            </div>
+          )}
+          <div className="trend-chart-foot">Sensor Tower 추정치 (ixbt.games 월간 집계 · gacharevenue 파이프라인) · <strong>모바일 iOS+Android + 중국 Android 추정 포함 '전체' 기준</strong>. 3개월 모두 동일 기준. 웹스토어·PC·콘솔 미집계</div>
+        </div>
+        <div className="trend-metrics">
+          {game.metrics.map((m, i) => (
+            <div className="tm-row" key={i}>
+              <div className="tm-k">{m.k}</div>
+              <div className={"tm-v " + (m.tone || "")}>{m.v}</div>
+              <div className="tm-trend">{m.trend}</div>
+            </div>
+          ))}
+        </div>
+      </div>
+      <div className="pickup-timeline">
+        {game.pickup.map((c, i) => <PickupCell cell={c} key={i} />)}
+      </div>
+      <div className="char-list">
+        {game.characters.map((c, i) => (
+          <CharacterAccordion char={c} key={i} defaultOpen={true} />
+        ))}
+      </div>
+    </article>
+  );
+}
+
+function InsightCards() {
+  return (
+    <div className="insight-cards">
+      {INSIGHTS.map((ins, i) => (
+        <div className="insight-card" key={i}>
+          <div className="idx mono">{String(i + 1).padStart(2, "0")}</div>
+          <div>
+            <h3>{ins.title}</h3>
+            <p>{ins.body}</p>
+          </div>
+          <div className="sources">{ins.sources}</div>
+        </div>
+      ))}
+    </div>
+  );
+}
+
+function MatrixTable() {
+  return (
+    <div>
+      <div className="matrix-wrap">
+        <table className="matrix">
+          <thead>
+            <tr>
+              <th style={{ width: 190 }}>GAME</th>
+              {MATRIX_COLS.map(c => <th key={c}>{c}</th>)}
+            </tr>
+          </thead>
+          <tbody>
+            {MATRIX_ROWS.map((row, i) => (
+              <tr key={i}>
+                <td className="row-label">{row.game}</td>
+                {row.cells.map((cell, j) => (
+                  <td key={j}>
+                    {typeof cell === "string"
+                      ? <span className="mono">{cell}</span>
+                      : <span><span className={"dot " + cell.dot} />{cell.t || "—"}</span>
+                    }
+                  </td>
+                ))}
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+      <div style={{ marginTop: 10, padding: "10px 14px", background: "var(--section)", border: "1px solid var(--line)", borderRadius: 6, fontSize: 11.5, color: "var(--fg-2)", display: "flex", alignItems: "center", gap: 18, flexWrap: "wrap" }}>
+        <span style={{ color: "var(--fg-4)", letterSpacing: "0.08em", textTransform: "uppercase", fontSize: 10.5 }}>점 범례</span>
+        <span style={{ display: "inline-flex", alignItems: "center", gap: 6 }}>
+          <span className="dot full" /> <b>뚜렷한 도입·강한 적용</b>
+        </span>
+        <span style={{ display: "inline-flex", alignItems: "center", gap: 6 }}>
+          <span className="dot half" /> <b>부분적·조건부 적용</b>
+        </span>
+        <span style={{ display: "inline-flex", alignItems: "center", gap: 6 }}>
+          <span className="dot none" /> <b>미도입·해당 없음</b>
+        </span>
+        <span style={{ marginLeft: "auto", color: "var(--fg-4)", fontSize: 10.5 }}>※ 강점/약점이 아닌 해당 특성의 도입 강도</span>
+      </div>
+    </div>
+  );
+}
+
+function DoDont() {
+  return (
+    <div className="dodont">
+      <div className="col do">
+        <h3>DO · 권장 패턴</h3>
+        <ul>
+          {DO_LIST.map((d, i) => (
+            <li key={i}>
+              {d.t.split(d.emph).map((part, idx, arr) => (
+                <React.Fragment key={idx}>
+                  {part}
+                  {idx < arr.length - 1 && <strong>{d.emph}</strong>}
+                </React.Fragment>
+              ))}
+            </li>
+          ))}
+        </ul>
+      </div>
+      <div className="col dont">
+        <h3>DON'T · 회피 패턴</h3>
+        <ul>
+          {DONT_LIST.map((d, i) => (
+            <li key={i}>
+              {d.t.split(d.emph).map((part, idx, arr) => (
+                <React.Fragment key={idx}>
+                  {part}
+                  {idx < arr.length - 1 && <strong>{d.emph}</strong>}
+                </React.Fragment>
+              ))}
+            </li>
+          ))}
+        </ul>
+      </div>
+    </div>
+  );
+}
+
+function Watchlist() {
+  const iconMap = GAMES.reduce((m, g) => { m[g.idx] = g.icon; return m; }, {});
+  return (
+    <div className="watchlist">
+      {WATCHLIST.map((w, i) => {
+        const icon = w.icon || (w.gameIdx ? iconMap[w.gameIdx] : null);
+        return (
+          <div className="watch-item" key={i}>
+            <div className="w-when">{w.when}</div>
+            {icon
+              ? <img className="watch-icon" src={icon} alt={w.game + " icon"} loading="lazy" />
+              : <div className="watch-icon-fallback" title={w.game}>?</div>}
+            <div className="w-main">
+              <div>
+                <span className="w-name">{w.name}</span>
+                <span className="w-game">/ {w.game}</span>
+              </div>
+              <div className="w-why">{w.why}</div>
+            </div>
+          </div>
+        );
+      })}
+    </div>
+  );
+}
+
+function Footer() {
+  return (
+    <footer className="rpt-footer">
+      <div>
+        <h4>방법론 주의사항 · METHODOLOGY CAVEATS</h4>
+        <ul>
+          <li><strong>⚠️ 매출 기준이 이번 호에서 바뀌었습니다 — 08~10호 차트와 직접 비교하면 안 됩니다:</strong> 본 호는 <strong>GACHAREVENUE(revenue.ennead.cc) 추정치</strong>를 사용한다. 08~10호는 ixbt.games·eog.gg 집계를 썼는데, 본 호 작성 시점(2026.12.02)에 <u>11월 수치를 공개한 트래커가 GACHAREVENUE뿐</u>이었기 때문이다. ixbt는 통상 익월 8~9일경 기사를 내고, eog.gg는 "Jun '25 – Oct '26 · Updated 4 November 2026"으로 10월에서 멈춰 있다. 두 계열의 <strong>10월 값이 최대 27% 어긋나므로 섞어 쓸 수 없다</strong> — 원신 $26M(ixbt) / $27.5M(ennead) · 스타레일 $15M / $14.5M · 젠레스 $16M / $14.4M · 명조 $28M / $29.85M · 니케 $15M / $15.8M · <strong>엔드필드 $8M / $10.2M</strong> · <strong>이환 $5M / $6.5M</strong>. 본 호의 전월 대비 증감률은 전부 ennead 기준끼리 계산한 값이다.</li>
+          <li><strong>추이 차트를 2개월(OCT·NOV)만 제시한 이유:</strong> 위 기준 전환 때문에 9월 값을 같은 축으로 확보할 수 없어, <strong>3개월 롤링 대신 2개월만</strong> 표기했다. 9월 수치가 필요하면 09·10호를 참조하되 축이 다르다는 점을 감안해야 한다. 픽업 타임라인(SEP·OCT·NOV)은 매출이 아니라 버전·배너 데이터이므로 종전대로 3개월을 유지했다.</li>
+          <li><strong>중국 매출 처리 — 추정치이며 게임별 편차가 큽니다:</strong> GACHAREVENUE는 "모바일 플랫폼만 집계하며, COMBINED는 전 지역 합산"이라고 명시한다. 중국 Android는 "중국 iOS 매출 추정치에 배수를 적용해 산출하며 Sensor Tower에서 온 값이 아니다"라고 밝히고 있고 배수는 공개하지 않는다. 7월 분해 실측 기준 중국 비중은 원신 64% · 엔드필드 59% · 젠레스 58% · 스타레일 45% · 명조 41% · 이환 38% · <strong>니케 6%</strong>였다. 따라서 <strong>스타레일 +293.4%·젠레스 −48.6%처럼 폭이 큰 수치는 중국 모델링 방식에 크게 좌우</strong>되며 절대값 신뢰구간이 넓다.</li>
+          <li><strong>11월 시장 전체 집계는 싣지 않았습니다:</strong> 검색 단계에서 확인된 11월 시장 총계가 10월 총계($546,800,000)와 동일한 값으로 나와 집계 시점 오류가 의심되므로, 확인될 때까지 본 호에서는 전체 시장 규모를 인용하지 않았다. 순위 역시 GACHAREVENUE 표 기준이며, ixbt의 11월 기사가 나오면 세부 순위가 달라질 수 있다.</li>
+          <li><strong>이환(NTE)은 모바일만 집계된 수치입니다 — 체급을 3~4배 과소평가합니다:</strong> 중국 매출의 약 65%, 글로벌 매출의 약 75%가 PC·PlayStation에서 발생한다(커뮤니티 집계이므로 근사치). 퍼블리셔 공시 기준으로는 10/28자 누적 글로벌 총매출이 RMB 27억을 넘었다. <u>본 호의 NTE 차트를 다른 6개 타이틀과 같은 축에서 체급 비교에 쓰면 안 된다.</u></li>
+          <li><strong>본 호에서 등급·사양을 확정하지 않은 항목:</strong> 이환 <strong>Elyms</strong>는 한국어 공략 자료가 정립되기 전이라 속성·역할·스킬 구조를 기술하지 않고 '한정 S급'까지만 적었다. 니케 <strong>홍련: 신살</strong>과 <strong>스카이</strong>도 세부 스킬 구조를 확정하지 않고 'SS급 추정'·'S급 추정'으로 표기했다(스카이의 철갑 코드·1버스트·지원형은 국내 매체 보도 기준). 스카이의 한국 서버 픽업 종료일은 공식 공지를 확보하지 못해 본문에 적지 않았다(일본 서버 공지 기준 12/3).</li>
+          <li><strong>티어 평가:</strong> SS/S/A/T0 등급은 한국(인벤·게임톡·게임메카·gamsgo·Vortex Gaming)과 영문(prydwen·Game8·Mobalytics·Icy Veins) 주요 공략 사이트의 종합 평가 가중 평균. 공식 지표 아님. 출시 1~3주 시점 데이터이며 밸런스 패치로 변동 가능. 젠레스 세베리안 로웰의 바람 저항 무시 수치는 출처에 따라 15%·20%로 엇갈려 다수 출처인 <strong>15%</strong>를 채택했다.</li>
+          <li><strong>한글 표기 기준:</strong> 캐릭터·진영·속성의 한글 표기는 <strong>공식 한국어 서비스 표기</strong>를 1순위로 따르고 한국어 게임 매체·나무위키로 교차 확인한다. 영문 위키의 로마자에서 한글을 역산하지 않는다. 본 호의 확인 결과 — 젠레스 <code>Severian Lowell</code>은 <strong>세베리안 로웰</strong>, 니케 <code>Scarlet: Goddeath</code>는 <strong>홍련: 신살</strong>, 스타레일 <code>Aeon ☆ Aha</code>는 <strong>에이언즈☆아하</strong>. <strong>이환(NTE)은 한국 정식 서비스 표기가 확인되지 않아 영문명을 주 표기로 쓴다</strong>(Elyms·Shinku·Exe·Chaos 등). 한글 음차는 캐릭터 카드 부제에만 참고로 병기했다.</li>
+          <li><strong>11월 신규의 출시일 분포 — 증감률 해석의 핵심 변수:</strong> 원신 미탸 11/4, 엔드필드 명하 11/5, 니케 홍련: 신살 11/5, 스타레일 아하 11/11, 젠레스 세베리안 로웰 11/11, 이환 Elyms 11/11, 명조 릴리 11/12, 니케 스카이 11/19. <strong>월초 개막 3종(원신·엔드필드·니케)이 모두 상승하거나 낙폭이 작았고, 월 중순 이후 개막은 당월 반영이 절반 이하</strong>다. 특히 젠레스 v3.3은 10/21–12/1 버전이라 신규 2명이 모두 월 중순에 걸려 10·11월 지표가 둘 다 깎였다.</li>
+          <li><strong>서버 기준:</strong> 모든 픽업 일정은 글로벌(아시아/북미) 기준. 중국 본토 서버 편성 및 시기와 상이할 수 있음. 일부 일정은 공식 공지가 아니라 공략 사이트·커뮤니티 정리본을 교차 확인한 값이며, 출처 간 차이가 있는 경우 다수 출처를 따랐다. 명조 v3.8 개막일은 국내 기사·공략 가이드의 <strong>11/12</strong>를 채택했다(영문 매체 한 곳은 12/12로 표기해 오기로 판단).</li>
+          <li><strong>성별 분류:</strong> '여캐/남캐'는 공식 설정 기반 분류. 이격(홍련: 신살)은 원본 캐릭터 성별 기준으로 집계한다. 본 호의 순신규 7종 중 남성은 원신 미탸와 엔드필드 명하 2종이다.</li>
+        </ul>
+      </div>
+      <div className="sources-list">
+        <h4>주요 출처 · SOURCES</h4>
+        <div className="sources-grid">
+          <div className="cat">
+            <div className="cat-label">매출 · 순위</div>
+            <div className="cat-item">ixbt.games 월간 집계 (Sensor Tower)</div>
+            <div className="cat-item">gacharevenue · GachaDash (분해 검증)</div>
+            <div className="cat-item">경향게임스 · 베타뉴스 국내 차트</div>
+          </div>
+          <div className="cat">
+            <div className="cat-label">픽업 · 버전 일정</div>
+            <div className="cat-item">BitTopup Wiki</div>
+            <div className="cat-item">gamsgo · Vortex Gaming</div>
+            <div className="cat-item">각 게임 공식 · HoYoLAB</div>
+          </div>
+          <div className="cat">
+            <div className="cat-label">캐릭터 제원</div>
+            <div className="cat-item">Fandom Wiki (각 타이틀)</div>
+            <div className="cat-item">나무위키 · Endfield Talos Wiki</div>
+            <div className="cat-item">공식 캐릭터 PV</div>
+          </div>
+          <div className="cat">
+            <div className="cat-label">유저 반응</div>
+            <div className="cat-item">인벤 · 루리웹 · 아카라이브</div>
+            <div className="cat-item">게임톡 · 디스이즈게임</div>
+            <div className="cat-item">r/gachagaming · ResetEra</div>
+          </div>
+        </div>
+        <div style={{ marginTop: 14, color: "var(--fg-4)", fontSize: 10.5, lineHeight: 1.55 }}>
+          © Internal Use Only · 본 보고서는 경쟁 분석 목적의 내부 문서이며,<br/>
+          게임·캐릭터 IP는 각 퍼블리셔 소유. 인용·재배포 금지.
+        </div>
+      </div>
+    </footer>
+  );
+}
+
+function GameCardButton({ game, onClick }) {
+  const charCount = game.characters.length;
+  return (
+    <button className="gcb" onClick={onClick}>
+      <div className="gcb-top">
+        {game.icon
+          ? <img className="gcb-icon" src={game.icon} alt={game.title + " icon"} loading="lazy" />
+          : <div className="gcb-idx mono">{game.idx}</div>}
+        <div className="gcb-title-wrap">
+          <div className="gcb-title">{game.title}</div>
+          <div className="gcb-studio mono">{game.studio} · {game.version}</div>
+        </div>
+        <div className="gcb-arrow">→</div>
+      </div>
+      <div className="gcb-metrics">
+        {game.metrics.map((m, i) => (
+          <div className="gcb-m" key={i}>
+            <div className="gcb-m-k mono">{m.k}</div>
+            <div className={"gcb-m-v " + (m.tone || "")}>{m.v}</div>
+          </div>
+        ))}
+      </div>
+      <div className="gcb-timeline">
+        {game.pickup.map((c, i) => (
+          <div className={"gcb-tl " + (c.unknown ? "unknown" : "")} key={i}>
+            <div className="gcb-tl-m mono">{c.month}</div>
+            <div className="gcb-tl-sw">
+              {c.tags.map((t, j) => <span className="sw" style={{ background: t }} key={j} />)}
+            </div>
+            <div className="gcb-tl-n">{c.chars}</div>
+          </div>
+        ))}
+      </div>
+      <div className="gcb-foot mono">
+        <span>{charCount} character{charCount > 1 ? "s" : ""}</span>
+        <span className="gcb-cta">세부 리포트 열기 ↗</span>
+      </div>
+    </button>
+  );
+}
+
+function GameDetailOverlay({ game, onClose, onPrev, onNext }) {
+  useEffect(() => {
+    const onKey = (e) => {
+      if (e.key === "Escape") onClose();
+      if (e.key === "ArrowLeft") onPrev();
+      if (e.key === "ArrowRight") onNext();
+    };
+    window.addEventListener("keydown", onKey);
+    document.body.style.overflow = "hidden";
+    return () => {
+      window.removeEventListener("keydown", onKey);
+      document.body.style.overflow = "";
+    };
+  }, [game, onClose, onPrev, onNext]);
+  return (
+    <div className="detail-overlay" onClick={onClose}>
+      <div className="detail-panel" onClick={(e) => e.stopPropagation()}>
+        <div className="detail-topbar">
+          <div className="detail-breadcrumb mono">
+            <span style={{ color: "var(--fg-4)" }}>DASHBOARD</span>
+            <span style={{ color: "var(--fg-4)", margin: "0 8px" }}>›</span>
+            <span style={{ color: "var(--fg-2)" }}>04 GAME CATALOG</span>
+            <span style={{ color: "var(--fg-4)", margin: "0 8px" }}>›</span>
+            <span style={{ color: "var(--info)" }}>{game.idx}</span>
+          </div>
+          <div className="detail-nav">
+            <button className="dn-btn" onClick={onPrev} title="이전 게임 (←)">← 이전</button>
+            <button className="dn-btn" onClick={onNext} title="다음 게임 (→)">다음 →</button>
+            <button className="dn-btn dn-close" onClick={onClose} title="닫기 (Esc)">✕ 닫기</button>
+          </div>
+        </div>
+        <div className="detail-scroll">
+          <div className="detail-inner">
+            <GameCard game={game} />
+          </div>
+        </div>
+      </div>
+    </div>
+  );
+}
+
+function App() {
+  const [activeIdx, setActiveIdx] = useState(null);
+  const open  = (i) => {
+    setActiveIdx(i);
+    window.history.pushState({ overlay: true }, "");
+  };
+  const close = () => {
+    if (window.history.state && window.history.state.overlay) {
+      window.history.back();
+    } else {
+      setActiveIdx(null);
+    }
+  };
+  const prev  = () => setActiveIdx((i) => i === null ? 0 : (i - 1 + GAMES.length) % GAMES.length);
+  const next  = () => setActiveIdx((i) => i === null ? 0 : (i + 1) % GAMES.length);
+  useEffect(() => {
+    const onPop = () => setActiveIdx(null);
+    window.addEventListener("popstate", onPop);
+    return () => window.removeEventListener("popstate", onPop);
+  }, []);
+  return (
+    <div className="page">
+      <div className="sticky-topbar">
+        <Header />
+        <TOC />
+      </div>
+      <Summary />
+      <SectionHead id="s2" sigil="01" title="공통 트렌드 분석 (cross-cutting insights)" hint="5 insights · 11월 실데이터 기반" />
+      <InsightCards />
+      <SectionHead id="s3" sigil="02" title="메커니즘·기믹 비교 매트릭스" hint="7 games × 5 cols" />
+      <MatrixTable />
+      <SectionHead id="s4" sigil="03" title="Do / Don't 체크리스트" hint="11월 사례 기반 재추출" />
+      <DoDont />
+      <SectionHead id="s1" sigil="04" title="게임별 카탈로그" hint="카드 선택 → 세부 리포트 (← → 키보드)" />
+      <LegendBar />
+      <div className="game-grid">
+        {GAMES.map((g, i) => (
+          <GameCardButton game={g} onClick={() => open(i)} key={i} />
+        ))}
+      </div>
+      <SectionHead id="s5" sigil="05" title="다음 달 주목 캐릭터" hint="watchlist · 2026.12" />
+      <Watchlist />
+      <Footer />
+      {activeIdx !== null && (
+        <GameDetailOverlay
+          game={GAMES[activeIdx]}
+          onClose={close}
+          onPrev={prev}
+          onNext={next}
+        />
+      )}
+    </div>
+  );
+}
+
+ReactDOM.createRoot(document.getElementById("root")).render(<App />);
+</script>
+</body>
+</html>
